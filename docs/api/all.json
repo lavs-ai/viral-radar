@@ -1,39 +1,43 @@
 {
-  "takenAt": "2026-12-13T03:34:15.525Z",
+  "takenAt": "2026-12-13T18:40:34.275Z",
   "records": [
     {
-      "entity": "Punch the Monkey",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
+      "entity": "Lee Majors, star of TV's 'Six Million Dollar Man' and 'Fall Guy,' dies at 87",
+      "source": "googlenews",
+      "phase": "GLOBAL",
       "status": "IGNITION",
-      "countryCount": 1,
+      "countries": [
+        "US",
+        "GB",
+        "CA",
+        "IE",
+        "NG",
+        "NZ",
+        "MY"
+      ],
+      "countryCount": 7,
       "newCountries": 0,
-      "effectiveCountries": 1,
+      "articleCount": 8,
+      "publisherCount": 7,
+      "publishers": [
+        "The New York Times",
+        "CBC",
+        "Yahoo",
+        "The Irish Times",
+        "Reuters",
+        "RNZ",
+        "The Star"
+      ],
+      "effectiveCountries": 7,
       "syndicated": false,
-      "ageHours": 24,
+      "ageHours": 0.5,
       "score": 100,
-      "confidence": 0.79,
+      "confidence": 0.57,
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://en.wikipedia.org/wiki/Punch_the_Monkey"
-    },
-    {
-      "entity": "Jake Lang",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "IGNITION",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 100,
-      "confidence": 0.79,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://en.wikipedia.org/wiki/Jake_Lang"
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5MQnl0a2c2NUJNMkRfZVFNX0tKb2JiQnNaYmRkRTN3Y09Jekp1UjJ3eUwxQ1BIWWlBRTRyeEl3QkFRa0RVZmtWX0tPZzBHT05sNnpYYWkxdThnTHI3bjFlMlRwaWJPQ3VROHhOZXBoam1PTXd2?oc=5",
+      "fp": "majors|million|six|star"
     },
     {
       "entity": "2026 Milwaukee Islamic Dawa Center shooting",
@@ -45,32 +49,51 @@
       "effectiveCountries": 1,
       "syndicated": false,
       "ageHours": 24,
-      "score": 93.1,
-      "confidence": 0.57,
+      "score": 100,
+      "confidence": 0.79,
       "category": null,
       "why": null,
       "angle": null,
       "url": "https://en.wikipedia.org/wiki/2026_Milwaukee_Islamic_Dawa_Center_shooting"
     },
     {
-      "entity": "Army–Navy Game",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
+      "entity": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelining Zelenskyy",
+      "source": "googlenews",
+      "phase": "LOCAL",
       "status": "IGNITION",
-      "countryCount": 1,
+      "countries": [
+        "US",
+        "GB",
+        "IN",
+        "SG",
+        "KE"
+      ],
+      "countryCount": 5,
       "newCountries": 0,
-      "effectiveCountries": 1,
+      "articleCount": 7,
+      "publisherCount": 7,
+      "publishers": [
+        "Bloomberg.com",
+        "Financial Times",
+        "The Telegraph",
+        "The Hindu",
+        "Reuters",
+        "The Straits Times",
+        "The Star, Kenya"
+      ],
+      "effectiveCountries": 5,
       "syndicated": false,
-      "ageHours": 24,
-      "score": 93.1,
-      "confidence": 0.57,
+      "ageHours": 1.1,
+      "score": 94.8,
+      "confidence": 0.35,
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://en.wikipedia.org/wiki/Army%E2%80%93Navy_Game"
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWVZJeWo2eDNuZ0xVcUpXWGtqcUxwMElQc0NQeElNZTV5WGl5SktrYVZxaGlYRW1tYTlIU0tjbTFQM0ozVDFYZ3JPWFVOaGMyLUFORWFydVRSc0VhWElMVmNiTmpoSVJBTDAzSE9ncEhWSDBsM2NFRkdYbWlxdkhVMHlVUVRBZGh0OEFBMl9YTDY2T1k4dzA0bENYOGE3aWdNWUMwWkRJVi1MUQ?oc=5",
+      "fp": "g20|putin|sidelining|zoom"
     },
     {
-      "entity": "Ruth Williams Khama",
+      "entity": "Jake Lang",
       "source": "wikipedia",
       "phase": "CONFIRMED",
       "status": "IGNITION",
@@ -84,41 +107,7 @@
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://es.wikipedia.org/wiki/Ruth_Williams_Khama"
-    },
-    {
-      "entity": "Ronwen Williams",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "IGNITION",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 93.1,
-      "confidence": 0.57,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://pt.wikipedia.org/wiki/Ronwen_Williams"
-    },
-    {
-      "entity": "Copa Intercontinental da FIFA de 2025",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "IGNITION",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 93.1,
-      "confidence": 0.57,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://pt.wikipedia.org/wiki/Copa_Intercontinental_da_FIFA_de_2025"
+      "url": "https://en.wikipedia.org/wiki/Jake_Lang"
     },
     {
       "entity": "Berkas:Andi Amran Sulaiman - Wakil Presiden Republik Indonesia.jpg",
@@ -138,36 +127,165 @@
       "url": "https://id.wikipedia.org/wiki/Berkas%3AAndi_Amran_Sulaiman_-_Wakil_Presiden_Republik_Indonesia.jpg"
     },
     {
-      "entity": "World reacts as Eisenkot ousts Netanyahu as Israeli PM",
+      "entity": "Arsenal vs. Bournemouth Predictions: Gunners Aiming to Escape Slump",
       "source": "googlenews",
       "phase": "LOCAL",
       "status": "IGNITION",
       "countries": [
-        "US",
+        "IE",
+        "NG",
         "MY",
-        "IN",
+        "PK",
         "KE"
       ],
-      "countryCount": 4,
+      "countryCount": 5,
       "newCountries": 0,
-      "articleCount": 4,
-      "publisherCount": 4,
+      "articleCount": 5,
+      "publisherCount": 5,
       "publishers": [
-        "The Times of Israel",
-        "Free Malaysia Today",
-        "The Times of India",
-        "Al Jazeera"
+        "Racing Post",
+        "LiveScore",
+        "The Sun",
+        "Yahoo Sports",
+        "Goal.com"
       ],
-      "effectiveCountries": 4,
+      "effectiveCountries": 5,
       "syndicated": false,
-      "ageHours": 2.1,
-      "score": 90.7,
+      "ageHours": 2.2,
+      "score": 91.9,
+      "confidence": 0.35,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQckFOU1VHSjZ0SW9uaWNyeXJBS3YxYmtKU2dsV0dpeWhRc2xzbTdjc0wxX0tPa3M4UlY4R3V1bWdYQTY1amwxMk1jY2gzMXY1WFFoTlE1NWZldFpVWE9zalNnTVFvLWlXeTIyZldhTHVFWG8zRjJkU1pDdmRONHN5WlZhNWlUcUs3LTJZaUUyTTRvQ21ucFMzT0szNnlnUEN4dzFoTkI0UWpxUHNxVnpvb05mV1R3QzdOU0hPMzBHOVZTZ3k4SjBBYW9za2pfc3V6YzhwODJVM29fcXRpOXVQa2w3WXI?oc=5",
+      "fp": "bet|bournemouth|builder|predictions"
+    },
+    {
+      "entity": "Unseasonably warm December weather",
+      "source": "bluesky",
+      "phase": "SIGNAL",
+      "status": "CLIMBING",
+      "countries": [],
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 88.8,
       "confidence": 0.57,
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNzZYaEJZU0hUMDAyYlVDNEdxNzdnd1N6THo4MnBPUG1BcmREWDhIM29PYlo3NlA5SWs4bGFPaTZ3WkY5ZG9yNFJLS2plQVd3LWsxMUxqcDJYZFdtZDJUb2FrMjZ4N0xXcGd3WGpjRWllcHNySFY4LTJXcy0zT3dGOFQ2Y2pFTTY2ZFdzMDU0bHZleGVCb3hSellRWXc5cTZwa0pxdlppR0hLZnIxSUFZVnA4TnJ6MTdZdEZUT1g3NC00aGd3aGxwZUhKZWJwY05Ca2fSAdcBQVVfeXFMTVBzZkE0UzNTUklaTUpsYkg2NElfUC1aWFVkM2NsM1FGUzJnbXM2TVdTVkNvR0c1Vm1HTFA4N19oWllWbEN3RDdIVWFDYlBsbTUxeVlkYTFLbW1oMEoyTHhUa2N4bHFlakthaWx1QTJoWkVxOFlkR1ZkYVVkSnhDdkIwVlhWSXB3c0wwclppOG56R3l4cXZmVk1teFZ3WHJwaUF2ZmpyMG4wQzZYaVJXQkVPbF9RVXNsOUhaeHVEcF9yQUVKZEtwYVcxUUdvbnItZWFUNGh6MnM?oc=5",
-      "fp": "aviv|israeli|netanyahu|tel"
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c9634d91195a"
+    },
+    {
+      "entity": "avengers the kang dynasty",
+      "source": "gtrends",
+      "phase": "SIGNAL",
+      "status": "PLATEAU",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 88.4,
+      "confidence": 1,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://trends.google.com/trends/explore?q=avengers%20the%20kang%20dynasty&geo=IN"
+    },
+    {
+      "entity": "Crystal Palace v Manchester United LIVE - Premier League latest as Mauricio Pochettino's side bid to avoid slumping to bottom spot in table",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "CLIMBING",
+      "countries": [
+        "GB",
+        "NG"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 4,
+      "publisherCount": 4,
+      "publishers": [
+        "The Telegraph",
+        "TNT Sports",
+        "The Guardian",
+        "BBC"
+      ],
+      "effectiveCountries": 2,
+      "syndicated": false,
+      "ageHours": 0.4,
+      "score": 87.6,
+      "confidence": 0.57,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQblJTdzlOVnhBMVR5MVVxaUhEV2QxODdUd09sbWtnVmRDdFM3N0FSMFlvdl8zR01zYU1TT3VZaDJ1cmxKWVpyVmVaZkRXUnEzSXRHYnlLUkJVZmVpZ0VTU3hDZU5uQ1Vlc2ZLSG9BYVpBajl2eEotb3dfYmVHWndYcGN5a2t3SWIyTjNpVVR0eXhqZ3lnaE9iSg?oc=5",
+      "fp": "city|league|man|premier"
+    },
+    {
+      "entity": "Arsenal 4-1 Bournemouth (Dec 13, 2026) Game Analysis",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "CLIMBING",
+      "countries": [
+        "GB",
+        "IN",
+        "SG"
+      ],
+      "countryCount": 3,
+      "newCountries": 0,
+      "articleCount": 3,
+      "publisherCount": 3,
+      "publishers": [
+        "BBC",
+        "ESPN India",
+        "ESPN"
+      ],
+      "effectiveCountries": 3,
+      "syndicated": false,
+      "ageHours": 2.7,
+      "score": 85.6,
+      "confidence": 0.57,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91U3V1YTlhVzZCOGhUMU1VSmdDVXk4QWZKQ3FvYi1IT1o3OXBfSlpDUmw2RzZoUE55dVE4aENQcHl0dzlLNVFJU2lKajlaazVyWEFKVFk0RDk2SUZuS1JOYWVEMWZySTBy?oc=5",
+      "fp": "arsenal|bournemouth|player|ødegaard"
+    },
+    {
+      "entity": "Lions v Toulouse: Five takeaways as Antoine Dupont orchestrates 'professional' victory in South Africa",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "IGNITION",
+      "countries": [
+        "ZA",
+        "PH"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 6,
+      "publisherCount": 6,
+      "publishers": [
+        "The Citizen",
+        "DW.com",
+        "Planet Rugby",
+        "IOL",
+        "BusinessWorld",
+        "Futura, le média qui explore le monde"
+      ],
+      "effectiveCountries": 2,
+      "syndicated": false,
+      "ageHours": 2.6,
+      "score": 84.6,
+      "confidence": 0.35,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUjlkS1VfSFE1VXljck9WaDRWNlhmdHdneWVCZzdpVzBpT0FZbnRpWGJZVHhWREVVdXBHUlBWaUxDWGNmSkZQdkZ0MWZuR0N3a0txa2czeW54OHUyOTF4N2QwdkZPRm1BcEZNQWEzMU8wcThFNEdsWHl0NjlSV05fNFhfdXNvdU9VUkRZZlRtQQ?oc=5",
+      "fp": "africa|donald|south|trump"
     },
     {
       "entity": "Martin Bakole",
@@ -181,6 +299,9 @@
       "ageHours": 24,
       "score": 83.1,
       "confidence": 0.35,
+      "category": null,
+      "why": null,
+      "angle": null,
       "url": "https://en.wikipedia.org/wiki/Martin_Bakole"
     },
     {
@@ -195,6 +316,9 @@
       "ageHours": 24,
       "score": 83.1,
       "confidence": 0.35,
+      "category": null,
+      "why": null,
+      "angle": null,
       "url": "https://en.wikipedia.org/wiki/Deontay_Wilder"
     },
     {
@@ -209,6 +333,9 @@
       "ageHours": 24,
       "score": 83.1,
       "confidence": 0.35,
+      "category": null,
+      "why": null,
+      "angle": null,
       "url": "https://en.wikipedia.org/wiki/Wrestlepalooza_(2026)"
     },
     {
@@ -223,6 +350,9 @@
       "ageHours": 24,
       "score": 83.1,
       "confidence": 0.35,
+      "category": null,
+      "why": null,
+      "angle": null,
       "url": "https://en.wikipedia.org/wiki/John_Nellis"
     },
     {
@@ -237,6 +367,9 @@
       "ageHours": 24,
       "score": 83.1,
       "confidence": 0.35,
+      "category": null,
+      "why": null,
+      "angle": null,
       "url": "https://en.wikipedia.org/wiki/Daniel_Dubois"
     },
     {
@@ -252,6 +385,20 @@
       "score": 83.1,
       "confidence": 0.35,
       "url": "https://en.wikipedia.org/wiki/MGI_All_Stars_2nd_Edition"
+    },
+    {
+      "entity": "Army–Navy Game",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "IGNITION",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 83.1,
+      "confidence": 0.35,
+      "url": "https://en.wikipedia.org/wiki/Army%E2%80%93Navy_Game"
     },
     {
       "entity": "Rosie Huntington-Whiteley",
@@ -350,6 +497,20 @@
       "score": 83.1,
       "confidence": 0.35,
       "url": "https://en.wikipedia.org/wiki/NBA_Cup"
+    },
+    {
+      "entity": "Punch the Monkey",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "IGNITION",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 83.1,
+      "confidence": 0.35,
+      "url": "https://en.wikipedia.org/wiki/Punch_the_Monkey"
     },
     {
       "entity": "Nuestra Señora de Guadalupe (México)",
@@ -506,6 +667,20 @@
       "url": "https://es.wikipedia.org/wiki/Sonido_de_libertad"
     },
     {
+      "entity": "Ruth Williams Khama",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "IGNITION",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 83.1,
+      "confidence": 0.35,
+      "url": "https://es.wikipedia.org/wiki/Ruth_Williams_Khama"
+    },
+    {
       "entity": "Calígula",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -632,6 +807,20 @@
       "url": "https://es.wikipedia.org/wiki/Jordi_Pujol"
     },
     {
+      "entity": "Ronwen Williams",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "IGNITION",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 83.1,
+      "confidence": 0.35,
+      "url": "https://pt.wikipedia.org/wiki/Ronwen_Williams"
+    },
+    {
       "entity": "Jão",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -700,6 +889,20 @@
       "score": 83.1,
       "confidence": 0.35,
       "url": "https://pt.wikipedia.org/wiki/Liga_dos_Campe%C3%B5es_da_CAF"
+    },
+    {
+      "entity": "Copa Intercontinental da FIFA de 2025",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "IGNITION",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 83.1,
+      "confidence": 0.35,
+      "url": "https://pt.wikipedia.org/wiki/Copa_Intercontinental_da_FIFA_de_2025"
     },
     {
       "entity": "Cabo Verde",
@@ -1794,242 +1997,160 @@
       "url": "https://id.wikipedia.org/wiki/RBTV_(Yogyakarta)"
     },
     {
-      "entity": "Louisiana votes in congressional runoffs",
+      "entity": "RBA interest rates decision as it happened: Reserve Bank holds rates at 4.85 per cent in reprieve for home owners before Christmas; Michele Bullock says bank remains ‘alert’ to inflation challenge",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "PLATEAU",
+      "countries": [
+        "AU",
+        "CA"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 2,
+      "publisherCount": 2,
+      "publishers": [
+        "SMH.com.au",
+        "CBC"
+      ],
+      "effectiveCountries": 2,
+      "syndicated": false,
+      "ageHours": 2.6,
+      "score": 81.8,
+      "confidence": 0.79,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQc19pMDdYRTNJU3NVakNqQmVCVXZ2T3dVd05RT2NKSW1UV2NXSTF5QjlfYzZBTVRvVWNCMzg2SncxOW1sZk5Kdm5ISjVSeGNHZkhELUxDcWpNcEhrQXJ0UHlJb3JWQ2dVdGpYMElEY01MQlB1Y1gyS0xad0RUcnFpRWgyWUMwTGd0OF9OZUhuUkhVN3UwS2Z5VF8yN2I1NUxOejI5WHhmNXhRZmlpbktwZ2phdzFGTmtJaXItNDNIVFRNZ19XYVVORnlYTlRDTk4xWDJHN3N3enV2ek9RRzFvalQ0RzNrYWo5V1pWam1jN1VqcWlUVUJsY0tXWGd5NVZ4RGRIQ3lmMFpDcExEX1NSMXlYZFZYclZFUmZmb1dHX0UxU1NKeDJHV1liZDR0QWdzaFdNQ1VDWC1ZUWduZFdrMGEyb1Q?oc=5",
+      "fp": "bank|christmas|michele|reserve"
+    },
+    {
+      "entity": "Avengers: Doomsday nears release",
       "source": "bluesky",
       "phase": "SIGNAL",
-      "status": "CLIMBING",
+      "status": "PLATEAU",
       "countries": [],
       "countryCount": 1,
       "newCountries": 0,
       "effectiveCountries": 1,
       "syndicated": false,
       "ageHours": 12,
-      "score": 82.2,
-      "confidence": 0.57,
+      "score": 80.9,
+      "confidence": 1,
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/39830444bbcd"
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7707f6e335ab"
     },
     {
-      "entity": "Manchester City and Chelsea share six goals in madcap Premier League clash",
+      "entity": "Deen Castronovo, Longtime Journey Drummer, Dead at 62",
       "source": "googlenews",
       "phase": "BREAKING",
       "status": "CLIMBING",
       "countries": [
-        "GB",
-        "IE",
-        "PK"
+        "US",
+        "CA",
+        "NZ"
       ],
       "countryCount": 3,
       "newCountries": 0,
       "articleCount": 3,
       "publisherCount": 3,
       "publishers": [
-        "The Guardian",
-        "Irish Independent",
-        "365Scores"
+        "Rolling Stone",
+        "TMZ",
+        "Stuff"
       ],
       "effectiveCountries": 3,
       "syndicated": false,
-      "ageHours": 5.4,
-      "score": 80.9,
-      "confidence": 0.57,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWU1vYmE1UUpXdTFKNzQ4bmlHUWROSUJfNEZfdXhEeG4xVFRoM2RlMzhscDRHNUJHQnJVbVNIWmc5R2k5MlhPbGdaYXdjeE5rXzdrV2xaaEVMRlQ3VmFRMnhDcldsLXBVZ2lUM3F2aWJucHIzZURVT0l2Y2E5Ni1KZTEzdWdxOFlIWFh5c0hQQ19KUFJmQjROVHgzRFczRE5IQXc?oc=5",
-      "fp": "chelsea|city|manchester|palmer"
-    },
-    {
-      "entity": "louisiana runoff election",
-      "source": "gtrends",
-      "phase": "SIGNAL",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 80.6,
-      "confidence": 0.79,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://trends.google.com/trends/explore?q=louisiana%20runoff%20election&geo=CA"
-    },
-    {
-      "entity": "punch the monkey",
-      "source": "gtrends",
-      "phase": "SIGNAL",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 80.6,
-      "confidence": 0.79,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://trends.google.com/trends/explore?q=punch%20the%20monkey&geo=BR"
-    },
-    {
-      "entity": "munich weather",
-      "source": "gtrends",
-      "phase": "SIGNAL",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 80.6,
-      "confidence": 0.79,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://trends.google.com/trends/explore?q=munich%20weather&geo=DE"
-    },
-    {
-      "entity": "jake lang",
-      "source": "gtrends",
-      "phase": "SIGNAL",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 80.6,
-      "confidence": 0.79,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://trends.google.com/trends/explore?q=jake%20lang&geo=ID"
-    },
-    {
-      "entity": "Describe your accent prompt",
-      "source": "bluesky",
-      "phase": "SIGNAL",
-      "status": "CLIMBING",
-      "countries": [],
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 80.1,
-      "confidence": 0.57,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0225e9928375"
-    },
-    {
-      "entity": "Warning for motorists in South Africa, and South African ambassador to the United States in hot water",
-      "source": "googlenews",
-      "phase": "BREAKING",
-      "status": "CLIMBING",
-      "countries": [
-        "ZA",
-        "IE"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 9,
-      "publisherCount": 8,
-      "publishers": [
-        "BusinessTech",
-        "MyBroadband",
-        "htxt.africa",
-        "SuperSport",
-        "Engineering News",
-        "IOL",
-        "RTE.ie",
-        "Planet Rugby"
-      ],
-      "effectiveCountries": 2,
-      "syndicated": false,
-      "ageHours": 0.8,
-      "score": 79,
+      "ageHours": 1.1,
+      "score": 79.9,
       "confidence": 0.35,
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPY0VsMGdHMVNSc21lS19ObjlUV09LZ3NWOXAwbkhlREpXeXJXQW54LW5MR083d1p1WnNJQ0lzcTBwLTROaXRXdlItWkJDNU5DVzVRM0VuWVNfTU1teFJfT1BpRHJvWnpGZ2tRQnF4dHlIUUNQZUVWRjZlM3NCd2V5RHhkcE5hbng1REpfN3Iwb3Buc2VvSEs2eUFBbmdXZHZhbEJlR2dpWWhzcGw3YVY0YXI5TlY2U1JkU2N6b2xyRzB5QVMtQ3NMb3JLNVZYVFR3QXFpOW44UGdGZk90amVQZ3E4QQ?oc=5",
-      "fp": "africa|african|south|united"
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN09GeWlrVTVQNFp2ekdxbkowYi1scTBEeFFkNWhMLUNsaW11RWpwcnItME9oZDdyX0tQMHBteTFGVnFxUFlBWXJEeTBYeUxDcjZra1JYQ3AwNEViQkZ1QWUwU1owVTlURlE5amZMcnJZQWNZLS0wai1IZ1JSV0ZTbmcwY056eG9pMDlCa2QtTFdXN25YT19lWnN4TVRDbDFkek1HT1hB?oc=5",
+      "fp": "castronovo|drummer|journey|longtime"
     },
     {
-      "entity": "‘I could be Jacky’: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating",
+      "entity": "Samsung Galaxy S27 Ultra: Privacy Display may get a substantial upgrade after all",
       "source": "googlenews",
       "phase": "BREAKING",
+      "status": "CLIMBING",
+      "countries": [
+        "IN",
+        "CA",
+        "ZA"
+      ],
+      "countryCount": 3,
+      "newCountries": 0,
+      "articleCount": 4,
+      "publisherCount": 4,
+      "publishers": [
+        "Notebookcheck",
+        "SamMobile",
+        "IOL",
+        "Tom's Guide"
+      ],
+      "effectiveCountries": 3,
+      "syndicated": false,
+      "ageHours": 4.7,
+      "score": 79.2,
+      "confidence": 0.35,
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHQwM2YxazBmcldGMkFQZ3A3bU1FYlVVTTNuaDRYZnFFV3B1dHlfR2psN3BLdHhaT3ZvbUFQbmttcjBNV1lwMXgyT2I5dmdDU3B6Y1BtZlMtY085Qkp2Uk43WlNBbkFmZmhwNlhvUE5UaW96T3hGYW96c09VejdzbDA0LUgwWDlpS203T3Ixa3c0UFQ1UUVkNFlkY3JERHNMaFRlSlFNN2FNWTE0ZEgzRFpIZlFsdy1vUFBfenJoUHp2Q1U?oc=5",
+      "fp": "galaxy|privacy|s27|ultra"
+    },
+    {
+      "entity": "Avengers Doomsday Box Office: Marvel Juggernaut goes past Dhurandhar: The Revenge advance in India",
+      "source": "googlenews",
+      "phase": "LOCAL",
       "status": "PLATEAU",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 2,
+      "publisherCount": 2,
+      "publishers": [
+        "Pinkvilla",
+        "Demokratis.co.id"
+      ],
+      "effectiveCountries": 2,
+      "syndicated": false,
+      "ageHours": 9.4,
+      "score": 76.4,
+      "confidence": 1,
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQRjMzbFBJOHVwUE1oRnNFaUxsVW1iOXBHcDduNEsyZFFsTTlMRHh1V0FROWpJV09Ba1MzLU1JNWZETlEwdkgwaFhNM2h1MFkyWXdZMW1EQkk1OUJwendxWmFnMFVkcW9VNDJLQVlKZ09YbXp1dnIzdndaejFxanBnbnEtVWZHdDk0UFVoald1TGlVb2tWNUpSV3BVeC10alV1MElaX3ljallnbk1Pc3F0VHFSWmF5QjB2TWdYQTFpeTM1a0JEU1VURzE2dE5KRDBXcU1RRmdhWVdJX3BjbjJqTklsc0R2aktzazBF0gHwAUFVX3lxTE45cTlKaU9sQ2YyMXBxcWVTV3V4cVFtQ1lkekdsREpfcmpZUXE4VkYyMjhyWDRTb3NQQVhpZHRBU0R2OEVSRTZXM0ktejJEdWpycC1lbmJCWGZxRlM3U2U3dHpoSFN0allJZk9EMFdXa2MzMU94Y0l1RHBIWWthY2xyX3F6b3ktQjM1NVg4VHV3X3dPeUVRajB2c3g0MG5fSmplOTZidWx4VkxtMWhXWWFNS3E0MzhxZ29zemc5QUpvU0lXMXBwbUZmRXJvd0RGbXYzeDZVX1V3MHNydW5XVndqT0dMSGQ1MUxXcmZXTnRZSg?oc=5",
+      "fp": "box|doomsday|marvel|office"
+    },
+    {
+      "entity": "\"Man-eater\" tiger captured in India after 8-day search",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "CLIMBING",
       "countries": [
         "US",
-        "GB"
+        "GB",
+        "IN"
       ],
-      "countryCount": 2,
+      "countryCount": 3,
       "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
+      "articleCount": 3,
+      "publisherCount": 3,
       "publishers": [
-        "NBC News",
-        "BBC"
-      ],
-      "effectiveCountries": 2,
-      "syndicated": false,
-      "ageHours": 3.3,
-      "score": 77.1,
-      "confidence": 0.79,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRXpaYUdiTlQ4THZDMGh4Tzd4cjRJRW1tQ0pjSGJlMnpVeFdPZUk4bGg5Tk1oRmRxdkZSNmx4V2lIeW04VVFqRXBGVXlpOXRQLVVqalF5eVVaNlJCTUV1b05DcWpBWjBvMjJ5dEt1NWZkYXd3Vm95UmFreDlYZFdraWlENUJfNzJmeUFHNjg4MXA4TWJ3NGkzZDQ1SDFpUXpKTU5sTHVJNy14Zw?oc=5",
-      "fp": "jacky|jie|liang|thousands"
-    },
-    {
-      "entity": "Copa Intercontinental da FIFA",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 75.8,
-      "confidence": 0.57,
-      "url": "https://pt.wikipedia.org/wiki/Copa_Intercontinental_da_FIFA"
-    },
-    {
-      "entity": "Two dead and three critical after Sydney dance music festival Epik where pill-testing was available",
-      "source": "googlenews",
-      "phase": "BREAKING",
-      "status": "PLATEAU",
-      "countries": [
-        "AU",
-        "NZ"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
+        "CBS News",
         "The Guardian",
-        "1News"
+        "Al Jazeera"
       ],
-      "effectiveCountries": 2,
+      "effectiveCountries": 3,
       "syndicated": false,
-      "ageHours": 0.9,
-      "score": 73.7,
-      "confidence": 0.57,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWEk0M1ljR0hWT3A5WnU0N3VtODIxYUQxR2tOZy1sNHE2dHRXbnpMZ0k3WFRPQmRnSzR2SDRMUnFUakhYN1JJMklEaFQ0WTJXM2RDbWxvNlJwUkRQZkpnYmVOcGZSeFdBVU9XRE8zOTRTWWd6UzhSMjBaU3VpTVAwSGRZZUtmb21iWUhhRXNvWFZCRHhkWUhMb201bVlrTGlQby1wV2N0QWthVTRFRGx5dnlsYmhHenB1Nl9rVg?oc=5",
-      "fp": "epik|sydney"
+      "ageHours": 4.2,
+      "score": 74.4,
+      "confidence": 0.35,
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TbTgtX1BGM2tWWkNrQ0EtZlpnRjg0alFBZjdVTjFYQ0xCVkZPN0ZUcDhHRGlrWnZOeFVtMVoxckROVEsxS1JJV29KZ05haFROaWd5LVNpbks4TEhRVWFYTF95U1hWMDg2VGJvRkl0SGFfX3c5VEE?oc=5",
+      "fp": "india"
     },
     {
       "entity": "Mundial de Clubes FIFA de 2025",
@@ -2060,38 +2181,7 @@
       "url": "https://it.wikipedia.org/wiki/Libero_De_Rienzo"
     },
     {
-      "entity": "Wordle today: The answer and hints for December 12, 2026",
-      "source": "googlenews",
-      "phase": "BREAKING",
-      "status": "PLATEAU",
-      "countries": [
-        "US",
-        "GB",
-        "IN",
-        "AU",
-        "CA",
-        "NZ"
-      ],
-      "countryCount": 6,
-      "newCountries": 0,
-      "articleCount": 6,
-      "publisherCount": 1,
-      "publishers": [
-        "Mashable"
-      ],
-      "effectiveCountries": 1,
-      "syndicated": true,
-      "ageHours": 0.5,
-      "score": 72.9,
-      "confidence": 0.57,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15d1ltS3htc3YyVnhyNGhyeC1wOC10SXRaaEE0YmQxZFRKb1YtaVY2WTJZdENJR2NER0xjVW5QU3NYVTZfd0FvZWNDdEpFMkVUc05oNHFlNHFNbW5qb2ppZml5d2VwS2RIenZHblpYc0paRkFJeEpUdVllTQ?oc=5",
-      "fp": "wordle today: the answer and hints for d"
-    },
-    {
-      "entity": "protect college sports act",
+      "entity": "bigg boss 20 winner",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2105,10 +2195,10 @@
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://trends.google.com/trends/explore?q=protect%20college%20sports%20act&geo=US"
+      "url": "https://trends.google.com/trends/explore?q=bigg%20boss%2020%20winner&geo=IN"
     },
     {
-      "entity": "manchester traffic",
+      "entity": "who is evicted from bigg boss 20 today",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2122,10 +2212,10 @@
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://trends.google.com/trends/explore?q=manchester%20traffic&geo=GB"
+      "url": "https://trends.google.com/trends/explore?q=who%20is%20evicted%20from%20bigg%20boss%2020%20today&geo=IN"
     },
     {
-      "entity": "charles johnson",
+      "entity": "football scores",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2139,10 +2229,10 @@
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://trends.google.com/trends/explore?q=charles%20johnson&geo=IN"
+      "url": "https://trends.google.com/trends/explore?q=football%20scores&geo=AU"
     },
     {
-      "entity": "doomsday",
+      "entity": "real sociedad vs getafe",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2156,10 +2246,10 @@
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://trends.google.com/trends/explore?q=doomsday&geo=DE"
+      "url": "https://trends.google.com/trends/explore?q=real%20sociedad%20vs%20getafe&geo=CA"
     },
     {
-      "entity": "ethel caterham",
+      "entity": "crystal palace x manchester united",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2170,7 +2260,41 @@
       "ageHours": 12,
       "score": 72.8,
       "confidence": 0.57,
-      "url": "https://trends.google.com/trends/explore?q=ethel%20caterham&geo=ID"
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://trends.google.com/trends/explore?q=crystal%20palace%20x%20manchester%20united&geo=BR"
+    },
+    {
+      "entity": "crystal palace – manunited",
+      "source": "gtrends",
+      "phase": "SIGNAL",
+      "status": "PLATEAU",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 72.8,
+      "confidence": 0.57,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://trends.google.com/trends/explore?q=crystal%20palace%20%E2%80%93%20manunited&geo=DE"
+    },
+    {
+      "entity": "real sociedad",
+      "source": "gtrends",
+      "phase": "SIGNAL",
+      "status": "PLATEAU",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 72.8,
+      "confidence": 0.57,
+      "url": "https://trends.google.com/trends/explore?q=real%20sociedad&geo=ID"
     },
     {
       "entity": "Genesis",
@@ -2185,20 +2309,6 @@
       "score": 72.6,
       "confidence": 0.35,
       "url": "https://it.wikipedia.org/wiki/Genesis"
-    },
-    {
-      "entity": "Anthony Joshua",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 72.1,
-      "confidence": 0.57,
-      "url": "https://en.wikipedia.org/wiki/Anthony_Joshua"
     },
     {
       "entity": "Perfect Stranger (film)",
@@ -2229,32 +2339,22 @@
       "url": "https://en.wikipedia.org/wiki/UFC_335"
     },
     {
-      "entity": "Beau Greaves",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
+      "entity": "Lee Majors dies",
+      "source": "bluesky",
+      "phase": "SIGNAL",
       "status": "PLATEAU",
+      "countries": [],
       "countryCount": 1,
       "newCountries": 0,
       "effectiveCountries": 1,
       "syndicated": false,
-      "ageHours": 24,
-      "score": 71.5,
+      "ageHours": 12,
+      "score": 70.9,
       "confidence": 0.57,
-      "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
-    },
-    {
-      "entity": "Copa Intercontinental de la FIFA 2026",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 71,
-      "confidence": 0.57,
-      "url": "https://es.wikipedia.org/wiki/Copa_Intercontinental_de_la_FIFA_2026"
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/69ed285119cf"
     },
     {
       "entity": "Natacha Polony",
@@ -2269,34 +2369,6 @@
       "score": 70.9,
       "confidence": 0.35,
       "url": "https://fr.wikipedia.org/wiki/Natacha_Polony"
-    },
-    {
-      "entity": "World Darts Championship: Beau Greaves dominates James Wade to become second woman ever to reach second round at Alexandra Palace",
-      "source": "googlenews",
-      "phase": "BREAKING",
-      "status": "PLATEAU",
-      "countries": [
-        "GB",
-        "IE"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "Sky Sports",
-        "Sporting Life"
-      ],
-      "effectiveCountries": 2,
-      "syndicated": false,
-      "ageHours": 2.7,
-      "score": 70.7,
-      "confidence": 0.57,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVHR0VU0wWnhxb2ZoQ0lyOTQ3SFdhd1JYQUcyczZTcFZ4NldaLS16R3dzdHlld1BIZjlMRC1rOEFGQzNfTXZGRjBjRlp4MkN1VzdEbVc2UVM0THdocnV5cW1HOHMtRTFwRUtBMkFKYXhCZHZwQkRrdEZyRTVGWkxrRGNyUElERW5NLWtxN0ZwYmtNbVdTTU9Kd3JUajFQTmNBZUtFejBmVVhsUXZGM3dnTjhJSW44bHJYOFcxdGtxMW15UGNpYktFRGhYSUlfSWFsMHppV3gxV1Rnd2lEbHVIMllDa0hiTFREVmFXOVJUd29PQ2pqYnZGZ04zSUJ5ZHlPOFFwbzU3NlhwZw?oc=5",
-      "fp": "beau|championship|darts|greaves"
     },
     {
       "entity": "Santa Lucia",
@@ -2341,6 +2413,49 @@
       "url": "https://es.wikipedia.org/wiki/D%C3%ADa_de_la_Virgen_de_Guadalupe"
     },
     {
+      "entity": "Judge blocks Trump's Washington golf course renovation until trial can be held",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "PLATEAU",
+      "countries": [
+        "US",
+        "CA"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 2,
+      "publisherCount": 2,
+      "publishers": [
+        "AP News",
+        "CBC"
+      ],
+      "effectiveCountries": 2,
+      "syndicated": false,
+      "ageHours": 4.9,
+      "score": 69.9,
+      "confidence": 0.57,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelpPN0hGRTI5S0RaWF82RUpKN3VVNHAxTWMwN3RqREJ5SnNQdHEzblNDczZWSXJkZ3JKczRQa0pjUUV5dkVCdGVqMDhDMHZOZ29HLV81dlRqYmhMR2xaSGp1c1BwZXBfNDRxbFFhdWJaeG5kcms4NmVyaFRXSlppUnV2VEVzem5Zc3pTS1d3eTVxd1R6Q0RJbg?oc=5",
+      "fp": "trump's|trumps|washington"
+    },
+    {
+      "entity": "NSA weighs limits on AI cryptography",
+      "source": "bluesky",
+      "phase": "SIGNAL",
+      "status": "CLIMBING",
+      "countries": [],
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 69.8,
+      "confidence": 0.35,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/df082f165253"
+    },
+    {
       "entity": "Manuel de Nóbrega",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -2353,24 +2468,6 @@
       "score": 69.7,
       "confidence": 0.35,
       "url": "https://pt.wikipedia.org/wiki/Manuel_de_N%C3%B3brega"
-    },
-    {
-      "entity": "Russ Vought threatens Minnesota actions",
-      "source": "bluesky",
-      "phase": "SIGNAL",
-      "status": "CLIMBING",
-      "countries": [],
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 69.6,
-      "confidence": 0.35,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ddafbe955bcd"
     },
     {
       "entity": "Persone più longeve",
@@ -2387,33 +2484,6 @@
       "url": "https://it.wikipedia.org/wiki/Persone_pi%C3%B9_longeve"
     },
     {
-      "entity": "BWF World Tour Finals 2026: Wang Zhiyi takes down top seed Yamaguchi Akane after ending An Seyoung's winning streak to book spot in final",
-      "source": "googlenews",
-      "phase": "LOCAL",
-      "status": "CLIMBING",
-      "countries": [
-        "IN",
-        "SG",
-        "MY"
-      ],
-      "countryCount": 3,
-      "newCountries": 0,
-      "articleCount": 5,
-      "publisherCount": 3,
-      "publishers": [
-        "Olympics",
-        "Free Malaysia Today",
-        "The Star"
-      ],
-      "effectiveCountries": 3,
-      "syndicated": false,
-      "ageHours": 10.8,
-      "score": 69.3,
-      "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUkI0YnRpQVU3bDloSXBFRkJndW5iem9wRTZ2SkFiLXhmMXlVWk5aSGFHaWdRUXladzlHcHZ2UXU4RThWLTBIS2lOQ3pySTNJZFQ0LVZMV01DbGxHSW16SW56eDVkRU1Yd3VXOWh5cEU1SlM0d0RUV2VJQ0F6aEpiYU9mSDhmZURqZWo4WDR6dGdSX2wxMWNNZC1OVzgzTnR4cnVPNEM5ZlJtQQ?oc=5",
-      "fp": "finals|lakshya|tour|world"
-    },
-    {
       "entity": "California (cantante)",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -2426,20 +2496,6 @@
       "score": 68.9,
       "confidence": 0.35,
       "url": "https://it.wikipedia.org/wiki/California_(cantante)"
-    },
-    {
-      "entity": "Copa Intercontinental da FIFA de 2026",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 68.5,
-      "confidence": 0.57,
-      "url": "https://pt.wikipedia.org/wiki/Copa_Intercontinental_da_FIFA_de_2026"
     },
     {
       "entity": "Oleksandr Ussyk",
@@ -2456,20 +2512,6 @@
       "url": "https://de.wikipedia.org/wiki/Oleksandr_Ussyk"
     },
     {
-      "entity": "Copa Intercontinental",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 68.4,
-      "confidence": 0.57,
-      "url": "https://pt.wikipedia.org/wiki/Copa_Intercontinental"
-    },
-    {
       "entity": "Torneio Internacional de Clubes Campeões - 1951",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -2484,59 +2526,22 @@
       "url": "https://pt.wikipedia.org/wiki/Torneio_Internacional_de_Clubes_Campe%C3%B5es_-_1951"
     },
     {
-      "entity": "Festival di Sanremo 2027",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 68.3,
-      "confidence": 0.57,
-      "url": "https://it.wikipedia.org/wiki/Festival_di_Sanremo_2027"
-    },
-    {
-      "entity": "11 killed, over 1,600 injured in huge blast at Serbian explosives factory",
-      "source": "googlenews",
-      "phase": "LOCAL",
+      "entity": "Dick Van Dyke turns 101",
+      "source": "bluesky",
+      "phase": "SIGNAL",
       "status": "CLIMBING",
-      "countries": [
-        "IN",
-        "CA",
-        "IE"
-      ],
-      "countryCount": 3,
-      "newCountries": 0,
-      "articleCount": 3,
-      "publisherCount": 3,
-      "publishers": [
-        "The Hindu",
-        "CTV News",
-        "The Journal"
-      ],
-      "effectiveCountries": 3,
-      "syndicated": false,
-      "ageHours": 10.3,
-      "score": 68.2,
-      "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTlhKV2t5dUVYYU1XWWpiQ1p5WmlqQW1GVlV4UGo4N1U4b01yRzEteG5GcVRQNVlRVERER2FYRTdwWUVad0VQSHd6Ry1KZmZfZ3FiZTJEdFpoV3RuM2hPY0ZtVWVJT2tQQ3Q5QkhYNzBiRUFIRmpkY3F2bXpVUGMzSHVjUGtfZ1FvUkRqOUZSU2JjeXMtc1Y2bmlyQWlyZE0xaU1YVHFTQUtqeUlhWURiYUw5aG5HdHJJRnF2WXJDT3BTM3NJM2ttZ3REb1dxbzJOZFM0?oc=5",
-      "fp": "serbian"
-    },
-    {
-      "entity": "Tyson Fury",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "PLATEAU",
+      "countries": [],
       "countryCount": 1,
       "newCountries": 0,
       "effectiveCountries": 1,
       "syndicated": false,
-      "ageHours": 24,
+      "ageHours": 12,
       "score": 68,
-      "confidence": 0.57,
-      "url": "https://en.wikipedia.org/wiki/Tyson_Fury"
+      "confidence": 0.35,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5a00d396e6c8"
     },
     {
       "entity": "Lista de clubes campeões mundiais de futebol",
@@ -2553,68 +2558,7 @@
       "url": "https://pt.wikipedia.org/wiki/Lista_de_clubes_campe%C3%B5es_mundiais_de_futebol"
     },
     {
-      "entity": "Male characters who aren't toxic",
-      "source": "bluesky",
-      "phase": "SIGNAL",
-      "status": "PLATEAU",
-      "countries": [],
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 67.7,
-      "confidence": 0.35,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/de0e39710173"
-    },
-    {
-      "entity": "Jake Lang chased out of Milwaukee",
-      "source": "bluesky",
-      "phase": "SIGNAL",
-      "status": "PLATEAU",
-      "countries": [],
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 67.6,
-      "confidence": 0.79,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/16f7beef6b23"
-    },
-    {
-      "entity": "PM Carney announces conclusion of Canada-India trade negotiations",
-      "source": "googlenews",
-      "phase": "BREAKING",
-      "status": "PLATEAU",
-      "countries": [
-        "IN",
-        "CA"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "The Hindu",
-        "CTV News"
-      ],
-      "effectiveCountries": 2,
-      "syndicated": false,
-      "ageHours": 0.6,
-      "score": 67.2,
-      "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZjl3OG9BWUFEQl9wOExkc0RjU1phdnRMMjE3dG9qYTZfcGVCdEFxTGNSYlR3MWlDbFh2bWhLTUZhbE10VmY5QWtlWDFMM0tneVYxNnJLN0htYUVmMXgxRUo4U2hpdkNvb3g3U284dFk2bHpKQ3ZpdktQWlBoSndhb3h2QWdPNGEwSFFOYjByTWxoV2Y2cl9sNkxyaFNzWmV2VDBIbElzVUNTRG9XTDQyaUtiTkE0UXYxdm1KQUEyNEx6TlN6NUFwSNIBzwFBVV95cUxOQ0MwbHFxMlFFUldmU1VkSXBJYVFrRS12VVZCWWFDTDgyRHoxWktudExiOXI2Z3RxaHkyQW1ncVdKNmc2dWh2aEVoNHFrNFRWS01URjVpVVRIR1lERkRVUDZUUlhMQTZTTHEzVjFMTTRnajZaeE9lWWdHeDBvTXNzdG9oM2J5b0JPM2lTaEpjMF9hamZRQXl4RjlaQWZyYjBiVEQxckRhUHVuZW91TGo0bVFWbE8zMGRxOThpeWNPbDdsWVJPY3Q0SmJOaENDMVk?oc=5",
-      "fp": "canada-india|carney|india-canada"
-    },
-    {
-      "entity": "Charles Oliveira",
+      "entity": "Copa Intercontinental da FIFA",
       "source": "wikipedia",
       "phase": "CONFIRMED",
       "status": "PLATEAU",
@@ -2623,9 +2567,36 @@
       "effectiveCountries": 1,
       "syndicated": false,
       "ageHours": 24,
-      "score": 67.2,
+      "score": 67.7,
+      "confidence": 0.35,
+      "url": "https://pt.wikipedia.org/wiki/Copa_Intercontinental_da_FIFA"
+    },
+    {
+      "entity": "Israel’s new leadership leaves Palestinians caught between hope and resignation",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "PLATEAU",
+      "countries": [
+        "GB",
+        "NG",
+        "PH",
+        "PK",
+        "KE"
+      ],
+      "countryCount": 5,
+      "newCountries": 0,
+      "articleCount": 5,
+      "publisherCount": 1,
+      "publishers": [
+        "The Guardian"
+      ],
+      "effectiveCountries": 1,
+      "syndicated": true,
+      "ageHours": 2.5,
+      "score": 67.4,
       "confidence": 0.57,
-      "url": "https://pt.wikipedia.org/wiki/Charles_Oliveira"
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOVcwMGJDblFaY0VUZzdFVEFBS1lHMVJhN2I5enN2aUJSOXVCb043Sl9mQVQwM3VjWHBmOEt3RkpId0d0U0RLWTFLTlNJU0lEQUZENjBsalZoek9MSTBGeTA5N2h3QVBQSTZZaExrbmQ2M20wRnV0T0g2LW5Rcm1ROTN2WWZnQkdGRm9iaGl0Ym1kRDRQOTEycWVpWm14dw?oc=5",
+      "fp": "palestinians"
     },
     {
       "entity": "Ángel Correa",
@@ -2642,24 +2613,6 @@
       "url": "https://es.wikipedia.org/wiki/%C3%81ngel_Correa"
     },
     {
-      "entity": "Dario Amodei consults his horse",
-      "source": "bluesky",
-      "phase": "SIGNAL",
-      "status": "PLATEAU",
-      "countries": [],
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 66.6,
-      "confidence": 0.57,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/67f1ad128312"
-    },
-    {
       "entity": "Mesin slot",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -2674,29 +2627,47 @@
       "url": "https://id.wikipedia.org/wiki/Mesin_slot"
     },
     {
-      "entity": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+      "entity": "Times investigates Epstein's elite network",
+      "source": "bluesky",
+      "phase": "SIGNAL",
+      "status": "PLATEAU",
+      "countries": [],
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 66.5,
+      "confidence": 0.35,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3932cc297d02"
+    },
+    {
+      "entity": "A Fungus That Attacks Plants Could Actually Give Them a Surprising New Superpower",
       "source": "googlenews",
       "phase": "BREAKING",
       "status": "PLATEAU",
       "countries": [
-        "GB",
-        "PK"
+        "AU",
+        "CA"
       ],
       "countryCount": 2,
       "newCountries": 0,
       "articleCount": 2,
       "publisherCount": 2,
       "publishers": [
-        "BBC",
-        "The Washington Post"
+        "ScienceAlert",
+        "Business in Vancouver"
       ],
       "effectiveCountries": 2,
       "syndicated": false,
-      "ageHours": 0.7,
-      "score": 66.5,
+      "ageHours": 2.6,
+      "score": 66,
       "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xLUxmdTdVel9nMk1vTWhsVGJQOXVFRG45T0RLTzN1WFd0SzBfSENmSTFIVk1oclZRaVJqbXdndEEzWm0xNUowQ1JpX2c0d1NNWGFHbm9TbkhpTDA?oc=5",
-      "fp": "serbia"
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQd24tcjN2SE9QaUpOX2l4SHdQQWpUN2dQWWFvckhrNFJMVlNSeGMzaFI0SmZUZzVnU0dXUEFtdTJkZEtZUGlkT0tJZDE4c0VyeTkyc3BHQ09rS3ZPZjJRVWNCNHVwYnp1NWN2bElaaUlOaG9WT1R3Z1NHOEh4a3NYRkRoU09DY2NaUkpycTRqd3ZhckwzQ3F1MkE3a3dYekJIUjZNRERNdGhhQzZUR29J?oc=5",
+      "fp": "attacks|could|fungus|plants"
     },
     {
       "entity": "Strage di piazza Fontana",
@@ -2713,22 +2684,29 @@
       "url": "https://it.wikipedia.org/wiki/Strage_di_piazza_Fontana"
     },
     {
-      "entity": "Al Leong dies at 74",
-      "source": "bluesky",
-      "phase": "SIGNAL",
+      "entity": "Race Result | 13 Dec 2026 | Sha Tin | Race 7 THE LONGINES HONG KONG MILE *Int'l Rating | HK Racing",
+      "source": "googlenews",
+      "phase": "LOCAL",
       "status": "PLATEAU",
-      "countries": [],
-      "countryCount": 1,
+      "countries": [
+        "SG",
+        "PH"
+      ],
+      "countryCount": 2,
       "newCountries": 0,
-      "effectiveCountries": 1,
+      "articleCount": 2,
+      "publisherCount": 2,
+      "publishers": [
+        "South China Morning Post",
+        "Daily Tribune"
+      ],
+      "effectiveCountries": 2,
       "syndicated": false,
-      "ageHours": 12,
+      "ageHours": 8.3,
       "score": 65.2,
-      "confidence": 0.35,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b418223cb060"
+      "confidence": 0.57,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoMzltckZvQkJMeW00aS1udlJsdVlraDVDQ09qcDJQcDByQ2xKSXFSVjA4LWN0VVpnYkVEa3QzNVY4ZkhIMzdSR2VFUFpKVXRubmoyTkNNVS1TRXdza2VYMVhURXp5T0U?oc=5",
+      "fp": "race|result|sha|tin"
     },
     {
       "entity": "Lennox Lewis",
@@ -2745,7 +2723,7 @@
       "url": "https://en.wikipedia.org/wiki/Lennox_Lewis"
     },
     {
-      "entity": "donovan mitchell",
+      "entity": "dylan sampson",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2756,10 +2734,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=donovan%20mitchell&geo=US"
+      "url": "https://trends.google.com/trends/explore?q=dylan%20sampson&geo=US"
     },
     {
-      "entity": "mike tyson",
+      "entity": "atlanta falcons vs cleveland browns match player stats",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2770,10 +2748,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=mike%20tyson&geo=US"
+      "url": "https://trends.google.com/trends/explore?q=atlanta%20falcons%20vs%20cleveland%20browns%20match%20player%20stats&geo=US"
     },
     {
-      "entity": "nbc news",
+      "entity": "geno smith",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2784,10 +2762,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=nbc%20news&geo=US"
+      "url": "https://trends.google.com/trends/explore?q=geno%20smith&geo=US"
     },
     {
-      "entity": "muerte",
+      "entity": "palace vs man utd",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2798,10 +2776,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=muerte&geo=US"
+      "url": "https://trends.google.com/trends/explore?q=palace%20vs%20man%20utd&geo=US"
     },
     {
-      "entity": "jude law",
+      "entity": "wisconsin volleyball",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2812,10 +2790,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=jude%20law&geo=US"
+      "url": "https://trends.google.com/trends/explore?q=wisconsin%20volleyball&geo=US"
     },
     {
-      "entity": "marisa tomei",
+      "entity": "tommy tremble",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2826,10 +2804,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=marisa%20tomei&geo=US"
+      "url": "https://trends.google.com/trends/explore?q=tommy%20tremble&geo=US"
     },
     {
-      "entity": "76ers",
+      "entity": "malik willis",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2840,10 +2818,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=76ers&geo=US"
+      "url": "https://trends.google.com/trends/explore?q=malik%20willis&geo=US"
     },
     {
-      "entity": "gonzaga vs creighton",
+      "entity": "andy dalton",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2854,10 +2832,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=gonzaga%20vs%20creighton&geo=US"
+      "url": "https://trends.google.com/trends/explore?q=andy%20dalton&geo=US"
     },
     {
-      "entity": "john malkovich",
+      "entity": "blake miller",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2868,10 +2846,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=john%20malkovich&geo=US"
+      "url": "https://trends.google.com/trends/explore?q=blake%20miller&geo=US"
     },
     {
-      "entity": "australia national cricket team vs new zealand national cricket team",
+      "entity": "lsu vs houston",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2882,10 +2860,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=australia%20national%20cricket%20team%20vs%20new%20zealand%20national%20cricket%20team&geo=GB"
+      "url": "https://trends.google.com/trends/explore?q=lsu%20vs%20houston&geo=US"
     },
     {
-      "entity": "suns vs timberwolves",
+      "entity": "matheus cunha",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2896,10 +2874,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=suns%20vs%20timberwolves&geo=GB"
+      "url": "https://trends.google.com/trends/explore?q=matheus%20cunha&geo=GB"
     },
     {
-      "entity": "mls",
+      "entity": "will ferrell",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2910,10 +2888,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=mls&geo=GB"
+      "url": "https://trends.google.com/trends/explore?q=will%20ferrell&geo=GB"
     },
     {
-      "entity": "ufc",
+      "entity": "bayern munich",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2924,10 +2902,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=ufc&geo=GB"
+      "url": "https://trends.google.com/trends/explore?q=bayern%20munich&geo=GB"
     },
     {
-      "entity": "heat vs knicks",
+      "entity": "fenerbahçe vs trabzonspor standings",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2938,10 +2916,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=heat%20vs%20knicks&geo=GB"
+      "url": "https://trends.google.com/trends/explore?q=fenerbah%C3%A7e%20vs%20trabzonspor%20standings&geo=GB"
     },
     {
-      "entity": "edinburgh news",
+      "entity": "browns vs falcons",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2952,10 +2930,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=edinburgh%20news&geo=GB"
+      "url": "https://trends.google.com/trends/explore?q=browns%20vs%20falcons&geo=GB"
     },
     {
-      "entity": "uk nuclear agency cyber attack",
+      "entity": "frank lampard",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2966,10 +2944,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=uk%20nuclear%20agency%20cyber%20attack&geo=GB"
+      "url": "https://trends.google.com/trends/explore?q=frank%20lampard&geo=GB"
     },
     {
-      "entity": "cavaliers vs warriors",
+      "entity": "werder vs leverkusen",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2980,10 +2958,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=cavaliers%20vs%20warriors&geo=GB"
+      "url": "https://trends.google.com/trends/explore?q=werder%20vs%20leverkusen&geo=GB"
     },
     {
-      "entity": "whitecaps",
+      "entity": "laura woods",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -2994,10 +2972,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=whitecaps&geo=GB"
+      "url": "https://trends.google.com/trends/explore?q=laura%20woods&geo=GB"
     },
     {
-      "entity": "आवेश खान",
+      "entity": "katie taylor",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3008,10 +2986,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=%E0%A4%86%E0%A4%B5%E0%A5%87%E0%A4%B6%20%E0%A4%96%E0%A4%BE%E0%A4%A8&geo=IN"
+      "url": "https://trends.google.com/trends/explore?q=katie%20taylor&geo=GB"
     },
     {
-      "entity": "ബിന്ദു കൃഷ്ണ",
+      "entity": "rory mcilroy",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3022,10 +3000,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=%E0%B4%AC%E0%B4%BF%E0%B4%A8%E0%B5%8D%E0%B4%A6%E0%B5%81%20%E0%B4%95%E0%B5%83%E0%B4%B7%E0%B5%8D%E0%B4%A3&geo=IN"
+      "url": "https://trends.google.com/trends/explore?q=rory%20mcilroy&geo=GB"
     },
     {
-      "entity": "elephant",
+      "entity": "paytm",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3036,10 +3014,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=elephant&geo=IN"
+      "url": "https://trends.google.com/trends/explore?q=paytm&geo=IN"
     },
     {
-      "entity": "रॉयल चैलेंजर्स बेंगलुरु",
+      "entity": "lee majors",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3050,10 +3028,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=%E0%A4%B0%E0%A5%89%E0%A4%AF%E0%A4%B2%20%E0%A4%9A%E0%A5%88%E0%A4%B2%E0%A5%87%E0%A4%82%E0%A4%9C%E0%A4%B0%E0%A5%8D%E0%A4%B8%20%E0%A4%AC%E0%A5%87%E0%A4%82%E0%A4%97%E0%A4%B2%E0%A5%81%E0%A4%B0%E0%A5%81&geo=IN"
+      "url": "https://trends.google.com/trends/explore?q=lee%20majors&geo=IN"
     },
     {
-      "entity": "மிஸ்டர். பாரத்",
+      "entity": "johan manzambi",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3064,10 +3042,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=%E0%AE%AE%E0%AE%BF%E0%AE%B8%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D.%20%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AE%A4%E0%AF%8D&geo=IN"
+      "url": "https://trends.google.com/trends/explore?q=johan%20manzambi&geo=IN"
     },
     {
-      "entity": "વળતર",
+      "entity": "ರಜೆ",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3078,10 +3056,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=%E0%AA%B5%E0%AA%B3%E0%AA%A4%E0%AA%B0&geo=IN"
+      "url": "https://trends.google.com/trends/explore?q=%E0%B2%B0%E0%B2%9C%E0%B3%86&geo=IN"
     },
     {
-      "entity": "दक्षिण आफ्रिका",
+      "entity": "nathaniel brown",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3092,10 +3070,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=%E0%A4%A6%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%A3%20%E0%A4%86%E0%A4%AB%E0%A5%8D%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE&geo=IN"
+      "url": "https://trends.google.com/trends/explore?q=nathaniel%20brown&geo=IN"
     },
     {
-      "entity": "गैंगस्टर",
+      "entity": "bundesliga",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3106,10 +3084,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=%E0%A4%97%E0%A5%88%E0%A4%82%E0%A4%97%E0%A4%B8%E0%A5%8D%E0%A4%9F%E0%A4%B0&geo=IN"
+      "url": "https://trends.google.com/trends/explore?q=bundesliga&geo=AU"
     },
     {
-      "entity": "तुकाराम मुंढे",
+      "entity": "news today",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3120,10 +3098,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=%E0%A4%A4%E0%A5%81%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%AE%20%E0%A4%AE%E0%A5%81%E0%A4%82%E0%A4%A2%E0%A5%87&geo=IN"
+      "url": "https://trends.google.com/trends/explore?q=news%20today&geo=AU"
     },
     {
-      "entity": "sydney roosters",
+      "entity": "hoffenheim vs bayern",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3134,10 +3112,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=sydney%20roosters&geo=AU"
+      "url": "https://trends.google.com/trends/explore?q=hoffenheim%20vs%20bayern&geo=AU"
     },
     {
-      "entity": "alex carey",
+      "entity": "aston villa",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3148,10 +3126,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=alex%20carey&geo=AU"
+      "url": "https://trends.google.com/trends/explore?q=aston%20villa&geo=AU"
     },
     {
-      "entity": "newcastle knights",
+      "entity": "sydney traffic",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3162,10 +3140,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=newcastle%20knights&geo=AU"
+      "url": "https://trends.google.com/trends/explore?q=sydney%20traffic&geo=AU"
     },
     {
-      "entity": "volodymyr zelenskyy",
+      "entity": "sydney airport",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3176,10 +3154,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=volodymyr%20zelenskyy&geo=AU"
+      "url": "https://trends.google.com/trends/explore?q=sydney%20airport&geo=AU"
     },
     {
-      "entity": "yaxel lendeborg",
+      "entity": "ban vs sa",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3190,10 +3168,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=yaxel%20lendeborg&geo=AU"
+      "url": "https://trends.google.com/trends/explore?q=ban%20vs%20sa&geo=AU"
     },
     {
-      "entity": "boxing results",
+      "entity": "hibernian vs rangers",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3204,10 +3182,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=boxing%20results&geo=AU"
+      "url": "https://trends.google.com/trends/explore?q=hibernian%20vs%20rangers&geo=AU"
     },
     {
-      "entity": "jermell charlo",
+      "entity": "gfl secure competition bureau inquiry",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3218,10 +3196,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=jermell%20charlo&geo=AU"
+      "url": "https://trends.google.com/trends/explore?q=gfl%20secure%20competition%20bureau%20inquiry&geo=CA"
     },
     {
-      "entity": "ifc",
+      "entity": "lions game",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3232,10 +3210,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=ifc&geo=AU"
+      "url": "https://trends.google.com/trends/explore?q=lions%20game&geo=CA"
     },
     {
-      "entity": "uf",
+      "entity": "raheim sanders",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3246,10 +3224,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=uf&geo=AU"
+      "url": "https://trends.google.com/trends/explore?q=raheim%20sanders&geo=CA"
     },
     {
-      "entity": "david genat",
+      "entity": "grant thornton leaderboard",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3260,10 +3238,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=david%20genat&geo=AU"
+      "url": "https://trends.google.com/trends/explore?q=grant%20thornton%20leaderboard&geo=CA"
     },
     {
-      "entity": "gavin mckenna",
+      "entity": "rennes vs monaco",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3274,10 +3252,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=gavin%20mckenna&geo=CA"
+      "url": "https://trends.google.com/trends/explore?q=rennes%20vs%20monaco&geo=CA"
     },
     {
-      "entity": "blueface",
+      "entity": "blue bloods",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3288,10 +3266,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=blueface&geo=CA"
+      "url": "https://trends.google.com/trends/explore?q=blue%20bloods&geo=CA"
     },
     {
-      "entity": "urc",
+      "entity": "texans vs commanders",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3302,10 +3280,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=urc&geo=CA"
+      "url": "https://trends.google.com/trends/explore?q=texans%20vs%20commanders&geo=CA"
     },
     {
-      "entity": "snow globe town",
+      "entity": "falcons vs browns",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3316,10 +3294,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=snow%20globe%20town&geo=CA"
+      "url": "https://trends.google.com/trends/explore?q=falcons%20vs%20browns&geo=CA"
     },
     {
-      "entity": "predators vs kraken",
+      "entity": "classificações de rennes x as monaco",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3330,10 +3308,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=predators%20vs%20kraken&geo=CA"
+      "url": "https://trends.google.com/trends/explore?q=classifica%C3%A7%C3%B5es%20de%20rennes%20x%20as%20monaco&geo=BR"
     },
     {
-      "entity": "morgan rielly",
+      "entity": "lyon",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3344,10 +3322,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=morgan%20rielly&geo=CA"
+      "url": "https://trends.google.com/trends/explore?q=lyon&geo=BR"
     },
     {
-      "entity": "goldeneyes",
+      "entity": "kansas city chiefs",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3358,10 +3336,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=goldeneyes&geo=CA"
+      "url": "https://trends.google.com/trends/explore?q=kansas%20city%20chiefs&geo=BR"
     },
     {
-      "entity": "oilers standings",
+      "entity": "mallorca x burgos cf",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3372,10 +3350,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=oilers%20standings&geo=CA"
+      "url": "https://trends.google.com/trends/explore?q=mallorca%20x%20burgos%20cf&geo=BR"
     },
     {
-      "entity": "golden state warriors",
+      "entity": "napoli x milan",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3386,10 +3364,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=golden%20state%20warriors&geo=BR"
+      "url": "https://trends.google.com/trends/explore?q=napoli%20x%20milan&geo=BR"
     },
     {
-      "entity": "lebron james",
+      "entity": "independiente del valle x barcelona sc",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3400,10 +3378,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=lebron%20james&geo=BR"
+      "url": "https://trends.google.com/trends/explore?q=independiente%20del%20valle%20x%20barcelona%20sc&geo=BR"
     },
     {
-      "entity": "furia x navi",
+      "entity": "alysson",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3414,10 +3392,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=furia%20x%20navi&geo=BR"
+      "url": "https://trends.google.com/trends/explore?q=alysson&geo=BR"
     },
     {
-      "entity": "altas horas",
+      "entity": "ajax x cambuur",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3428,10 +3406,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=altas%20horas&geo=BR"
+      "url": "https://trends.google.com/trends/explore?q=ajax%20x%20cambuur&geo=BR"
     },
     {
-      "entity": "topuria",
+      "entity": "sessão da tarde",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3442,10 +3420,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=topuria&geo=BR"
+      "url": "https://trends.google.com/trends/explore?q=sess%C3%A3o%20da%20tarde&geo=BR"
     },
     {
-      "entity": "enquete a fazenda",
+      "entity": "bundesliga tabelle",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3456,10 +3434,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=enquete%20a%20fazenda&geo=BR"
+      "url": "https://trends.google.com/trends/explore?q=bundesliga%20tabelle&geo=DE"
     },
     {
-      "entity": "dana white",
+      "entity": "1. bundesliga tabelle",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3470,10 +3448,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=dana%20white&geo=BR"
+      "url": "https://trends.google.com/trends/explore?q=1.%20bundesliga%20tabelle&geo=DE"
     },
     {
-      "entity": "bobby green",
+      "entity": "browns – falcons",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3484,10 +3462,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=bobby%20green&geo=DE"
+      "url": "https://trends.google.com/trends/explore?q=browns%20%E2%80%93%20falcons&geo=DE"
     },
     {
-      "entity": "whitecaps – st. louis",
+      "entity": "commanders – texans",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3498,10 +3476,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=whitecaps%20%E2%80%93%20st.%20louis&geo=DE"
+      "url": "https://trends.google.com/trends/explore?q=commanders%20%E2%80%93%20texans&geo=DE"
     },
     {
-      "entity": "damian pinas",
+      "entity": "paok",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3512,10 +3490,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=damian%20pinas&geo=DE"
+      "url": "https://trends.google.com/trends/explore?q=paok&geo=DE"
     },
     {
-      "entity": "iptv",
+      "entity": "bundesliga spiele",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3526,10 +3504,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=iptv&geo=DE"
+      "url": "https://trends.google.com/trends/explore?q=bundesliga%20spiele&geo=DE"
     },
     {
-      "entity": "ufc heute",
+      "entity": "lindsey vonn",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3540,10 +3518,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=ufc%20heute&geo=DE"
+      "url": "https://trends.google.com/trends/explore?q=lindsey%20vonn&geo=DE"
     },
     {
-      "entity": "cavaliers – warriors",
+      "entity": "islamismus",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3554,10 +3532,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=cavaliers%20%E2%80%93%20warriors&geo=DE"
+      "url": "https://trends.google.com/trends/explore?q=islamismus&geo=DE"
     },
     {
-      "entity": "munich news",
+      "entity": "super g damen heute",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3568,10 +3546,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=munich%20news&geo=DE"
+      "url": "https://trends.google.com/trends/explore?q=super%20g%20damen%20heute&geo=DE"
     },
     {
-      "entity": "jazz vs nuggets",
+      "entity": "liga jerman",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3582,10 +3560,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=jazz%20vs%20nuggets&geo=ID"
+      "url": "https://trends.google.com/trends/explore?q=liga%20jerman&geo=ID"
     },
     {
-      "entity": "real madrid vs real zaragoza",
+      "entity": "ajax vs cambuur",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3596,10 +3574,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=real%20madrid%20vs%20real%20zaragoza&geo=ID"
+      "url": "https://trends.google.com/trends/explore?q=ajax%20vs%20cambuur&geo=ID"
     },
     {
-      "entity": "whitecaps vs st. louis city",
+      "entity": "vitoria guimaraes",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3610,10 +3588,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=whitecaps%20vs%20st.%20louis%20city&geo=ID"
+      "url": "https://trends.google.com/trends/explore?q=vitoria%20guimaraes&geo=ID"
     },
     {
-      "entity": "frosinone calcio",
+      "entity": "piala dunia u17",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3624,10 +3602,10 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=frosinone%20calcio&geo=ID"
+      "url": "https://trends.google.com/trends/explore?q=piala%20dunia%20u17&geo=ID"
     },
     {
-      "entity": "perlinsos digital",
+      "entity": "bremen vs leverkusen",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3638,46 +3616,25 @@
       "ageHours": 12,
       "score": 65,
       "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=perlinsos%20digital&geo=ID"
+      "url": "https://trends.google.com/trends/explore?q=bremen%20vs%20leverkusen&geo=ID"
     },
     {
-      "entity": "kapolri suyudi",
-      "source": "gtrends",
+      "entity": "Russia's war in Ukraine",
+      "source": "bluesky",
       "phase": "SIGNAL",
       "status": "PLATEAU",
+      "countries": [],
       "countryCount": 1,
       "newCountries": 0,
       "effectiveCountries": 1,
       "syndicated": false,
       "ageHours": 12,
-      "score": 65,
-      "confidence": 0.35,
-      "url": "https://trends.google.com/trends/explore?q=kapolri%20suyudi&geo=ID"
-    },
-    {
-      "entity": "Mourners pay tribute to Punch the lonely monkey in Japan",
-      "source": "googlenews",
-      "phase": "LOCAL",
-      "status": "PLATEAU",
-      "countries": [
-        "GB",
-        "PH"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "Al Jazeera",
-        "Reuters"
-      ],
-      "effectiveCountries": 2,
-      "syndicated": false,
-      "ageHours": 9.5,
       "score": 64.9,
-      "confidence": 0.79,
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSE5xWGU0dkF1dWhyQWZ6WWxRUjdrUGdkQVZxMmxvdFRlTUE4bDlhQ3JHNEJqY1oyMEhKdlB1YXpkVDNYSlQzMmlHMVFaY1hVa2NrWm1DeW83TnBvWmRmdF94dldaRWhQUTZVMkQ3SVdrOUF4R2dBeThjZ0V3cjliem1TaHFJRWJQQnlxdWg4OGRfT0cyZkhXbjJhZHprVHfSAaQBQVVfeXFMT0EyTTk4UTN2akxXbVFtZmduQ3lYVXhlSnRMc05sUWhIMGRuU0ROZ2RRT1VVMVhLaUNrVHpFSTdPbENXZzdPcm9PaC1XNV9zX1pzRWdselN6SkZIYlhyVnBZc2dEcFlMVEpUNENGTGdrbkRKRkZGdlpLVkxjNDdFcTBpN19RZ3I0aGRUTmVWRTVSMGFMRmhDSjJSNTBKQkxjZkttTDg?oc=5",
-      "fp": "japan|punch"
+      "confidence": 0.35,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c0340487a00e"
     },
     {
       "entity": "Thiago Silva",
@@ -3708,30 +3665,45 @@
       "url": "https://pt.wikipedia.org/wiki/Marina_Ruy_Barbosa"
     },
     {
-      "entity": "Liverpool player ratings vs Leeds United: Florian Wirtz shows flashes but Reds frustrated in Anfield stalemate",
+      "entity": "Anthony Joshua",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "PLATEAU",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 64.4,
+      "confidence": 0.35,
+      "url": "https://en.wikipedia.org/wiki/Anthony_Joshua"
+    },
+    {
+      "entity": "First photos of space from Nasa's Nancy Grace Roman telescope",
       "source": "googlenews",
       "phase": "LOCAL",
       "status": "PLATEAU",
       "countries": [
-        "SG",
-        "NG",
-        "KE"
+        "US",
+        "GB",
+        "IN",
+        "CA"
       ],
-      "countryCount": 3,
+      "countryCount": 4,
       "newCountries": 0,
-      "articleCount": 3,
+      "articleCount": 4,
       "publisherCount": 2,
       "publishers": [
-        "London Evening Standard",
-        "Goal.com"
+        "Science Daily",
+        "BBC"
       ],
       "effectiveCountries": 2,
       "syndicated": true,
-      "ageHours": 6.7,
-      "score": 64.3,
-      "confidence": 0.57,
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcm1LZXJSX0tKUjlmSWVGc0hTWU9ZVmFYbU5lb3U1WnpOd05qVFFGQWVqMmMxS3E5bVRPS2N2cktNZnlNUFl0VTQtWWRkb2NqZDVPeExPUmJxdGxpTG42cHZJUmdsRWM2VnRMQ3RUdE5CYjZaOWxpcXBLbVR1V2NEcTJFcldXTEU3TlNEV0k0RUJPRTdDa0QzaGZscDZvMlRyTDd6R1lsQzNIRUo2bnJZWlpyQnNxOHN1RmE1bXNiVi1Wdl9GWjJiSUhvU0RHZVU1V1FWQUJlRV9rNFJTZnJUSktMYllXbFptV2NSZE05RzlvdmJsRzZ0TQ?oc=5",
-      "fp": "florian|leeds|starting|united"
+      "ageHours": 6.2,
+      "score": 64,
+      "confidence": 0.35,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHc0F4M0ZOX2xQWmdGSzFXelE4VEk5WEdpY2VOSHc5c1dNcDNxb19pdTUzNHp3MVRTbHVLRDRXang0bVo5WFJHTHFpV3k4SXUtWEt1TXVkem9lekhLS3VSMHFDWFZwMFdmTEdpbFZyUQ?oc=5",
+      "fp": "nasa's|roman|space|telescope"
     },
     {
       "entity": "Oleksandr Usyk",
@@ -3748,54 +3720,18 @@
       "url": "https://en.wikipedia.org/wiki/Oleksandr_Usyk"
     },
     {
-      "entity": "Chelsea player ratings vs Man City: Pedro Neto and Cole Palmer shine but Levi Colwill own goal denies Blues in thrilling 3-3 draw",
-      "source": "googlenews",
-      "phase": "BREAKING",
+      "entity": "Beau Greaves",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
       "status": "PLATEAU",
-      "countries": [
-        "NG",
-        "KE"
-      ],
-      "countryCount": 2,
+      "countryCount": 1,
       "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "ESPN",
-        "Goal.com"
-      ],
-      "effectiveCountries": 2,
+      "effectiveCountries": 1,
       "syndicated": false,
-      "ageHours": 2.4,
+      "ageHours": 24,
       "score": 63.8,
       "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVZxQmpCYXZ4RFlzVXhKbDNwV1ZKdlBPNnUwZkRXRDZFamI2Vkh1M1Iyc20xdExFSEdhcUwxeE04TFdaUUt6UVdhMjhQRTRpdzd2NEZSb2ZXaXJJU3N4SVhpOGVzNkVZdjdMWkhLQXNmbVZENHBMZW1rOFNJNVFyZVZ3bVZRd3RrbWR2dGI4X3gyS2xmaUNCX1NMNVpxTE1PRTdVenBxNWF3aXBKNzd6c2ZtZktPamxXYjNyZlhn?oc=5",
-      "fp": "chelsea|city|colwill|points"
-    },
-    {
-      "entity": "Palmeiras vs. Mamelodi Sundowns - Ronwen Williams heroics set up PSG clash in Intercontinental Cup final",
-      "source": "googlenews",
-      "phase": "LOCAL",
-      "status": "PLATEAU",
-      "countries": [
-        "ZA",
-        "NG"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "ESPN",
-        "Goal.com"
-      ],
-      "effectiveCountries": 2,
-      "syndicated": false,
-      "ageHours": 6.1,
-      "score": 63.5,
-      "confidence": 0.57,
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRzItVUlsVmtnaDJoaktFTGQ4X09mRV9TbjJYbFVlZHlRZ2t5N2NIX1FSV3cyZGJMVjRxUUdKaVYtcWRIUXRmRnhjT2tFYThlVU5hN0piUjhWYzRZVmw5czM5Q0JQZElJZFkwR0JvU0JFQlZCMUxXX0Zha0lEbWlCS2l1Qmx4b1JfS2dDZHk3M3ZrZVNSUmtyWHBCaXRSNmRldDJxM3JJbm95Z3F5azZ6QS1RUllURHBqNVJQeTFleF80V2xjODNfcDZDakExeGxxNGNHZUN6WlZpMkxR?oc=5",
-      "fp": "mamelodi|ronwen|sundowns|williams"
+      "url": "https://en.wikipedia.org/wiki/Beau_Greaves"
     },
     {
       "entity": "George Michael",
@@ -3812,19 +3748,18 @@
       "url": "https://en.wikipedia.org/wiki/George_Michael"
     },
     {
-      "entity": "OpenAI launches GPT-6.3 Astra",
-      "source": "bluesky",
-      "phase": "SIGNAL",
+      "entity": "Copa Intercontinental de la FIFA 2026",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
       "status": "PLATEAU",
-      "countries": [],
       "countryCount": 1,
       "newCountries": 0,
       "effectiveCountries": 1,
       "syndicated": false,
-      "ageHours": 12,
-      "score": 63.3,
+      "ageHours": 24,
+      "score": 63.4,
       "confidence": 0.35,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d370279ff48f"
+      "url": "https://es.wikipedia.org/wiki/Copa_Intercontinental_de_la_FIFA_2026"
     },
     {
       "entity": "Silvio Santos",
@@ -3911,7 +3846,7 @@
       "url": "https://pt.wikipedia.org/wiki/Diego_Lopes"
     },
     {
-      "entity": "Influencers and vitamin K shot refusals",
+      "entity": "Advent calendar day 12",
       "source": "bluesky",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -3923,57 +3858,88 @@
       "ageHours": 12,
       "score": 61.4,
       "confidence": 0.35,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/544e25cedad1"
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/711a19a7a242"
     },
     {
-      "entity": "The Killers Guitarist's Wife Describes Terrifying Escape With Baby During Burglary",
+      "entity": "Copa Intercontinental da FIFA de 2026",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "PLATEAU",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 61.2,
+      "confidence": 0.35,
+      "url": "https://pt.wikipedia.org/wiki/Copa_Intercontinental_da_FIFA_de_2026"
+    },
+    {
+      "entity": "Serbia begins national mourning after deadly factory blast",
       "source": "googlenews",
       "phase": "BREAKING",
       "status": "PLATEAU",
       "countries": [
-        "US",
-        "CA"
+        "GB",
+        "IN"
       ],
       "countryCount": 2,
       "newCountries": 0,
       "articleCount": 2,
       "publisherCount": 2,
       "publishers": [
-        "Los Angeles Times",
-        "TMZ"
+        "The Guardian",
+        "Euronews"
       ],
       "effectiveCountries": 2,
       "syndicated": false,
-      "ageHours": 3.8,
-      "score": 61.3,
+      "ageHours": 5.9,
+      "score": 61.1,
       "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYjVjWTNkSDVvcFdHSEZzWThiTHRXZXk2T2drbFFsSjI2ckdqMmt5QUItVkpSNHdiNHNMVVFHb2lxU2F5X0tPWjktR2pRSVRHNUNSTHBfSl9tcDRVZDY3b21XYWIwamhscHdzd1hEYnZxSnVWYzNiWjdSTXBQQjltVGR0aVRhNk9yOFI4a19FcU1QOUxGVll2YndTa1JsSUtBUXRmcGQtMDg?oc=5",
-      "fp": "brentwood|dave|keuning|killers"
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORF8zOFdHNHhtcUh2ZHpneno2eFk3ak9CRklvNmF1VDZ6REdWSTFENnJKTXVELXN6elRxMUx4ejNra25hZFpFbWNKcC1CR3hXM2RVWUdUM3VqVUs4RHNjeE81bTA5dVRnUWhtalNpcHZ0eUlNQVpEUFU2YVJhVGM0aGd5MnBSa0pvWTdIbFQxdHVjTHR2dGxDcENaMW1sMVg0Nk1qVUtZOXVhemM?oc=5",
+      "fp": "serbia begins national mourning after de"
     },
     {
-      "entity": "Kenya urges Japan to sustain global health funding to advance UHC",
-      "source": "googlenews",
-      "phase": "BREAKING",
+      "entity": "Copa Intercontinental",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
       "status": "PLATEAU",
-      "countries": [
-        "PK",
-        "KE"
-      ],
-      "countryCount": 2,
+      "countryCount": 1,
       "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "Dawn",
-        "KBC Digital"
-      ],
-      "effectiveCountries": 2,
+      "effectiveCountries": 1,
       "syndicated": false,
-      "ageHours": 3.8,
-      "score": 61.3,
+      "ageHours": 24,
+      "score": 61.1,
       "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObHBiY0RxcGFpcFBEanZrczZGSEkwZUpYdml6anJ2dlN3ZHNQbVNEU3MwRFktX2pJaGg4d3RXbjVfcUpCZmFGOUE1X2xvcXlpd2hMOVViSEFoS2oxOEQ2ckxXZWQtX2JoeHh2M0FDMEFjclZaNDFRQm96cG15R3V4YkRaODJDVUVadzdUdU5nUlM?oc=5",
-      "fp": "japan|uhc"
+      "url": "https://pt.wikipedia.org/wiki/Copa_Intercontinental"
+    },
+    {
+      "entity": "Festival di Sanremo 2027",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "PLATEAU",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 61,
+      "confidence": 0.35,
+      "url": "https://it.wikipedia.org/wiki/Festival_di_Sanremo_2027"
+    },
+    {
+      "entity": "Tyson Fury",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "PLATEAU",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 60.7,
+      "confidence": 0.35,
+      "url": "https://en.wikipedia.org/wiki/Tyson_Fury"
     },
     {
       "entity": "Carlos Alberto de Nóbrega",
@@ -3990,34 +3956,7 @@
       "url": "https://pt.wikipedia.org/wiki/Carlos_Alberto_de_N%C3%B3brega"
     },
     {
-      "entity": "AI Spots Ancient Quasars Hidden in Deep-Sky Surveys",
-      "source": "googlenews",
-      "phase": "BREAKING",
-      "status": "PLATEAU",
-      "countries": [
-        "CA",
-        "IE",
-        "NG",
-        "KE",
-        "MY"
-      ],
-      "countryCount": 5,
-      "newCountries": 0,
-      "articleCount": 5,
-      "publisherCount": 1,
-      "publishers": [
-        "Universe Today"
-      ],
-      "effectiveCountries": 1,
-      "syndicated": true,
-      "ageHours": 0.8,
-      "score": 59.8,
-      "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdVEtbWVqeGdLdTBYYVQwTERUdGNid0NwVDRsOGxwU1pPWUktdHJNU25kQ083UDZBRTBKUU94alIwdWhXekFLbVlDZFRZTlZPUi1nZVZGR3NwY2RlTHdSNHZFaE9yQjE0YVV4aUUySUNBYWpzN0lkYmdhQ1A5S3ZIcUczMzJEcUhpdGl3SF9sS2U5UENp?oc=5",
-      "fp": "ancient|hidden|quasars|spots"
-    },
-    {
-      "entity": "Sociedade Esportiva Palmeiras",
+      "entity": "Charles Oliveira",
       "source": "wikipedia",
       "phase": "CONFIRMED",
       "status": "PLATEAU",
@@ -4026,9 +3965,9 @@
       "effectiveCountries": 1,
       "syndicated": false,
       "ageHours": 24,
-      "score": 59.4,
-      "confidence": 0.57,
-      "url": "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_Palmeiras"
+      "score": 60,
+      "confidence": 0.35,
+      "url": "https://pt.wikipedia.org/wiki/Charles_Oliveira"
     },
     {
       "entity": "Catherine II",
@@ -4043,56 +3982,6 @@
       "score": 59.4,
       "confidence": 0.35,
       "url": "https://fr.wikipedia.org/wiki/Catherine_II"
-    },
-    {
-      "entity": "Trump signs funding bill to avoid government shutdown",
-      "source": "googlenews",
-      "phase": "BREAKING",
-      "status": "PLATEAU",
-      "countries": [
-        "US",
-        "CA"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "CNBC",
-        "Al Jazeera"
-      ],
-      "effectiveCountries": 2,
-      "syndicated": false,
-      "ageHours": 5.5,
-      "score": 58.8,
-      "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWRGX2pORXB2aUFNWlEwVjNiV1hfNkR5OWZEb2Fwa3Z1N2p4b0tVMmI2YTJNYWFPYS1BMFhlY19uNEZKQjItQzRLaUVEMjZfMlJSTXctLTktaDFfWTQza2cwYTU2dDBiUWFZUU04SkN2QTROcEttbEVLeXdhNjRlMko3aDdKNGFrSG4tbW9FZ3JqRXlF0gGaAUFVX3lxTE5lQ1RaRHFvMGZIZGROQTBkMFhpeGxwekhBMHBmeEtDRHlsMEJfc3RJbnFKNmNkUXNxYmlQdWVleEJDWDZQYUlSYkRUeDlpZmN5cjZjMkctXzRJYnFvZmNNOGhMSkIwU041QmlHNEZhSUtCZm9wQVBHRGNmam5zeVh6Vm1aVEtCR2dWaTR1U1pBSVBHZk0wV2lTUUE?oc=5",
-      "fp": "trump signs funding bill to avoid govern"
-    },
-    {
-      "entity": "US plays down expectations for Trump and Xi's G20 dinner",
-      "source": "googlenews",
-      "phase": "BREAKING",
-      "status": "PLATEAU",
-      "countries": [
-        "GB",
-        "SG"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "The Guardian",
-        "CNA"
-      ],
-      "effectiveCountries": 2,
-      "syndicated": false,
-      "ageHours": 5.5,
-      "score": 58.8,
-      "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOFVRbWN1MTU5alk2c0twX09hZUdGRVAtYlFhQVRYajJ2LThPSEVBNW41VVd3akdyamlpYUVxdWNjVUdIeG82QWVTSjRiX255bDdiYjFsd201TzdrX1A5Q08wNUlkMER6SU5BeG5wWjNnOEJZSUtCV21aNUhpV0VVU0tOVGlwaGpCZml4bS1VVFhiSmNMUUpwYVd0aDVINXJrdzJuM2xvRjN4LTlvYkItanpmcGN5aEowWnFN?oc=5",
-      "fp": "g20|miami|trump|xi's"
     },
     {
       "entity": "Mundial de Clubes FIFA",
@@ -4123,7 +4012,7 @@
       "url": "https://pt.wikipedia.org/wiki/Allan_Nascimento"
     },
     {
-      "entity": "Putin agrees to holiday ceasefire",
+      "entity": "Trump's tense call with Zelensky",
       "source": "bluesky",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -4138,7 +4027,7 @@
       "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fb1171a1d1e4"
     },
     {
-      "entity": "Home Christmas tree decorating",
+      "entity": "Embarrassing work holiday party stories",
       "source": "bluesky",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -4150,7 +4039,7 @@
       "ageHours": 12,
       "score": 57.6,
       "confidence": 0.35,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bb38da16a219"
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be9db9b3a5ad"
     },
     {
       "entity": "Emma Marrone",
@@ -4165,6 +4054,32 @@
       "score": 57.4,
       "confidence": 0.35,
       "url": "https://it.wikipedia.org/wiki/Emma_Marrone"
+    },
+    {
+      "entity": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+      "source": "googlenews",
+      "phase": "LOCAL",
+      "status": "PLATEAU",
+      "countries": [
+        "GB",
+        "AU",
+        "SG"
+      ],
+      "countryCount": 3,
+      "newCountries": 0,
+      "articleCount": 3,
+      "publisherCount": 2,
+      "publishers": [
+        "The Register",
+        "Help Net Security"
+      ],
+      "effectiveCountries": 2,
+      "syndicated": true,
+      "ageHours": 9.7,
+      "score": 57.2,
+      "confidence": 0.35,
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTHVwRWpQSE53VTZOczI5MWJIYm1wU2tER0hNc1Azck1wSFN5bWNhb2VxN2M5cUlKUWxOYnVKTW1GbmVGcVBBdnRfY3lHVUFuLUkyNHBwSEk2bk5mdnNYekZ0TGxXamRqb2drSjR0d09RN1pleU5Ud1hfMWlXcklocDVUdmVhbmpDODZwZS1QQldnXzk0ckFnLWIzM0QzZUNxRmJPZ0NURm0yTGRBbU9IVnh2UEZIakJwNjRsMTYtelFkMEQtSjVoLUFxWVk0YXR2RURBbWVldHk?oc=5",
+      "fp": "hcp|iis|microsoft|nemesiis"
     },
     {
       "entity": "Pretória",
@@ -4195,49 +4110,29 @@
       "url": "https://de.wikipedia.org/wiki/Johannes_Wiegelmann"
     },
     {
-      "entity": "The Game Awards 2026 recap — everything announced, including BioShock 4, Lord of the Rings, KOTOR Remake and more",
+      "entity": "'With great pleasure, I introduce my wife': Malaysian singer-composer Hael Husaini confirms marriage to singer Dayang Nurfaizah",
       "source": "googlenews",
-      "phase": "FADING",
+      "phase": "LOCAL",
       "status": "PLATEAU",
       "countries": [
-        "US",
-        "IN",
-        "CA",
-        "PH",
-        "PK"
+        "SG",
+        "MY"
       ],
-      "countryCount": 5,
+      "countryCount": 2,
       "newCountries": 0,
-      "articleCount": 5,
-      "publisherCount": 4,
+      "articleCount": 2,
+      "publisherCount": 2,
       "publishers": [
-        "Tom's Guide",
-        "The American Bazaar",
-        "CBC",
-        "Bloomberg"
+        "AsiaOne",
+        "Malay Mail"
       ],
-      "effectiveCountries": 4,
-      "syndicated": true,
-      "ageHours": 31.2,
-      "score": 56.4,
-      "confidence": 0.57,
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON1ByRkxaNFBVeXpnVkpEcjNXR3VmMFpoajkycWlNOXhfTmVrMHN4LWp6VDMtWDFKamVJSEVxYXo1cnYxX1FCWDJyVWdxRXBYQTU3TUFUcmc0TXVtcUtSVkFGZ2hEZ1FnWkdLM3p0Z3lYQUFLaGRWTjlid0cyMWsyY0xWS1dndUhHSG1PMnZCcE5RVEc3dGNESlZpMDR1VUl3RS1OdGE0c0lKTndyM2tkRVE3cjkzcUhtdlcwNlFETFExUUdCX0xNOG5YdUhSSHpuLUJnbFVQQXA?oc=5",
-      "fp": "awards|bioshock|game|lord"
-    },
-    {
-      "entity": "Heisman Trophy ceremony",
-      "source": "bluesky",
-      "phase": "SIGNAL",
-      "status": "PLATEAU",
-      "countries": [],
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
+      "effectiveCountries": 2,
       "syndicated": false,
-      "ageHours": 12,
-      "score": 56.4,
+      "ageHours": 9.4,
+      "score": 56.2,
       "confidence": 0.35,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1387088d44db"
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNW03UG9yOTBKcGZrNTR3SEF2S1NyS1U5TldNSzJoMFZqLUNNTHNtanpnWkI2dE94MU5nSGM5SEc2dFMtNEs2akZIWU5WbG5HR0xFZ2VZeGNUQXczdy1oWkxrelVwaGRjMHR4WVBKWkZWLTl3dHYxUUdhal9ELW5qUlFjWVBZTk8tejdSV0dOdkp5MXNLMENXYWVxMEhNcE5XTUZCOEY1UTExd1pBQy1MTjlRd21qS204WGJ0dg?oc=5",
+      "fp": "dayang|hael|husaini|malaysian"
     },
     {
       "entity": "Sara Mortensen",
@@ -4254,29 +4149,58 @@
       "url": "https://fr.wikipedia.org/wiki/Sara_Mortensen"
     },
     {
-      "entity": "Die Hard actor dubbed 'most killed man in Hollywood' dies",
+      "entity": "Hundreds gather in Toronto to remember Jacky Liang, Chinese chef killed in New York subway attack",
       "source": "googlenews",
       "phase": "LOCAL",
       "status": "PLATEAU",
       "countries": [
-        "GB",
-        "NZ"
+        "CA",
+        "MY"
       ],
       "countryCount": 2,
       "newCountries": 0,
       "articleCount": 2,
       "publisherCount": 2,
       "publishers": [
-        "The Independent",
-        "NZ Herald"
+        "CityNews Toronto",
+        "The Star"
       ],
       "effectiveCountries": 2,
       "syndicated": false,
-      "ageHours": 6.3,
+      "ageHours": 12.6,
+      "score": 56,
+      "confidence": 0.57,
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMjRsaFhGMVVCa1hDLUlPV0xwdnczQ0NoUDVjMGxMMFlVdzRxTjA4bDVoazlzeWg3Zlc1SERIRWllaTNfaEEyQTE3cFlEbi1mR2U2ZFNyMWRCREZoQVRRc2lHMTMxOWJxVWRfT2ZhbXZVcENaMTczWWNtN1YzZHdfczUtbXUwU3dZankzWklYVnExQzVBRlduNDV3V1pxTnNLenEzTG9fN2JoTE9OdFF4SGlPWlp3ZFgwVXU0d05kWXdGU0J6emlBWndZQWpOODhpSHc?oc=5",
+      "fp": "chinese|jacky|liang|toronto"
+    },
+    {
+      "entity": "Gun groups reject Muslim gun rights",
+      "source": "bluesky",
+      "phase": "SIGNAL",
+      "status": "PLATEAU",
+      "countries": [],
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
       "score": 56,
       "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOelJHek03Y19OM0dZUUo2XzE3TkxYdXl0eE9uYzloeDQtTlZ6Z0ExOFU3YXlFQXR0UnFOSnpZamhKZV9Zek5UbEk1YlZxRHkwcFg0MTVKZm9mR09jeGhHZHE4eTItTWlvc3gxRnNjTFhTejNodFpYdUp5dGt4SmU5cktZTGJ4MXQ2eHdpLXNja0c3UVJKbVpsSmNrMHNvY3N0VFlYd1Zn?oc=5",
-      "fp": "hard|hollywood'"
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1f03f9fcc6fa"
+    },
+    {
+      "entity": "Hong Kong",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "PLATEAU",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 55.9,
+      "confidence": 0.57,
+      "url": "https://id.wikipedia.org/wiki/Hong_Kong"
     },
     {
       "entity": "Massimiliano Alvini",
@@ -4293,20 +4217,6 @@
       "url": "https://it.wikipedia.org/wiki/Massimiliano_Alvini"
     },
     {
-      "entity": "PDC World Darts Championship 2027",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 55.7,
-      "confidence": 0.57,
-      "url": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
-    },
-    {
       "entity": "Jalisse",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -4319,6 +4229,31 @@
       "score": 55.5,
       "confidence": 0.35,
       "url": "https://it.wikipedia.org/wiki/Jalisse"
+    },
+    {
+      "entity": "'He knew it!' Jeremy Doku hails Erling Haaland telepathy as Manchester City and Chelsea share six-goal thriller",
+      "source": "googlenews",
+      "phase": "LOCAL",
+      "status": "PLATEAU",
+      "countries": [
+        "NG",
+        "KE"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 2,
+      "publisherCount": 2,
+      "publishers": [
+        "Goal.com",
+        "LiveScore"
+      ],
+      "effectiveCountries": 2,
+      "syndicated": false,
+      "ageHours": 12.8,
+      "score": 55.2,
+      "confidence": 0.57,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVW54UFlCNXM2a2dEVW93TjJXSjhVQUxJcmFjZXRpR3RDS01BNXExYmk4dTFxNUxRLTE1Mldib0ZoZHRoTW5BeGpUZmJMVGIweW4yYlVHTVg5VjBUeHdGYWxqdjhPTXZndm9HOHd3YW51S0Z2V0FnbjFWZUpYd2NkTTJFUGFsN1BPXzk5WjV0eDFZUzg0U3QycWRBX0hpcmNWS1ZOdm5uZUtJMzdrb1ZqMGt5Yw?oc=5",
+      "fp": "doku|erling|haaland|jeremy"
     },
     {
       "entity": "CloudWalk",
@@ -4335,31 +4270,6 @@
       "url": "https://pt.wikipedia.org/wiki/CloudWalk"
     },
     {
-      "entity": "The Chase star Mark Labbett in intensive care after collapsing at home",
-      "source": "googlenews",
-      "phase": "LOCAL",
-      "status": "PLATEAU",
-      "countries": [
-        "GB",
-        "NZ"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "Digital Spy",
-        "1News"
-      ],
-      "effectiveCountries": 2,
-      "syndicated": false,
-      "ageHours": 7,
-      "score": 55.1,
-      "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVFMzU1hfc0VhNERLRjRGbUhFVEgyZDEwYmJLaWp3YXJnUGpkbF9FaGg3NDZSenpTYmtPXzZNWF83YUhnSDBYSGx0ZUYwalloMVE2bDA3T2JTRmY2T3I4TEJYdUY2YWpCaVRwaUlTdk1NQWVwRlZCX3V2RWZCc3dFRk1rSFJ3QQ?oc=5",
-      "fp": "chase|chases|labbett|mark"
-    },
-    {
       "entity": "Sérvia",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -4374,43 +4284,44 @@
       "url": "https://pt.wikipedia.org/wiki/S%C3%A9rvia"
     },
     {
-      "entity": "PRESIDENT TINUBU CONGRATULATES ANTHONY JOSHUA ON HISTORIC VICTORY OVER TYSON FURY",
+      "entity": "Trump plans Vietnam trade agreement at G20 as India talks make progress",
       "source": "googlenews",
       "phase": "LOCAL",
       "status": "PLATEAU",
       "countries": [
-        "GB",
-        "NG"
+        "CA",
+        "SG"
       ],
       "countryCount": 2,
       "newCountries": 0,
       "articleCount": 2,
       "publisherCount": 2,
       "publishers": [
-        "The Independent",
-        "The State House, Abuja"
+        "CBC",
+        "CNA"
       ],
       "effectiveCountries": 2,
       "syndicated": false,
-      "ageHours": 14.4,
-      "score": 54.7,
-      "confidence": 0.57,
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZkl1YzVTSlNYZjBrODhicko2WFdsbTQ3b2xva01NOXRlYUxkQXNrRnRQRDhISUFMaEFRNi1zZnMzdC1ZanJ2WnZSMTBtamtic3dZREUwSVd6djRuWGcwZTJ5aUd2UFBfa1dMQXBlb29YVkJmVXNGckd1b21ETWFqWU9JeW90OUZ4dVRWNDZfdWlkSFk2TWhrdVpwNDlEV0dadEY2WWlVV0hfQQ?oc=5",
-      "fp": "fury|joshua|tinubu|tyson"
+      "ageHours": 9.6,
+      "score": 54.9,
+      "confidence": 0.35,
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ROUcxM2RVZVBIVXlUaTd3QXNMOG56V1I1MzdCbW5IVW03Tkh6VjdTSDNzeDlsT0JCWHlreVV2ZWI4dksxNTF4aHRxYUUtSjdHbTByc3NxSHNYSl9nVl9Bc2hIcWJDTTFRY1JTVnd2NUdNa1Y3Y3NaWA?oc=5",
+      "fp": "g20|india|trump's|vietnam"
     },
     {
-      "entity": "Ethel Caterham",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
+      "entity": "Crenshaw backs strikes on Cuba",
+      "source": "bluesky",
+      "phase": "SIGNAL",
       "status": "PLATEAU",
+      "countries": [],
       "countryCount": 1,
       "newCountries": 0,
       "effectiveCountries": 1,
       "syndicated": false,
-      "ageHours": 24,
-      "score": 54.7,
-      "confidence": 0.57,
-      "url": "https://en.wikipedia.org/wiki/Ethel_Caterham"
+      "ageHours": 12,
+      "score": 54.5,
+      "confidence": 0.35,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cb47410c1454"
     },
     {
       "entity": "Federico García Lorca",
@@ -4441,44 +4352,57 @@
       "url": "https://id.wikipedia.org/wiki/Muhammad_Syarifuddin"
     },
     {
-      "entity": "2027 PDC World Darts Championship",
+      "entity": "Avengers: Doomsday",
       "source": "wikipedia",
       "phase": "CONFIRMED",
-      "status": "PLATEAU",
+      "status": "DECAYING",
       "countryCount": 1,
       "newCountries": 0,
       "effectiveCountries": 1,
       "syndicated": false,
       "ageHours": 24,
       "score": 54.3,
-      "confidence": 0.57,
-      "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+      "confidence": 1,
+      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
     },
     {
-      "entity": "Unravelling and overcoming the thermodynamic limits of hybridization selectivity by strain-forming probes and wild-type blocker",
+      "entity": "Trump's DC golf course lawsuit",
+      "source": "bluesky",
+      "phase": "SIGNAL",
+      "status": "PLATEAU",
+      "countries": [],
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 54.2,
+      "confidence": 0.57,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0ef8c894ad39"
+    },
+    {
+      "entity": "Fans Excited As Wizkid Arrives In Lagos, Set To Headline Detty December Fest",
       "source": "googlenews",
       "phase": "BREAKING",
       "status": "PLATEAU",
       "countries": [
-        "NG",
-        "PH",
-        "KE",
-        "MY"
+        "NG"
       ],
-      "countryCount": 4,
+      "countryCount": 1,
       "newCountries": 0,
-      "articleCount": 4,
-      "publisherCount": 1,
+      "articleCount": 2,
+      "publisherCount": 2,
       "publishers": [
-        "Oxford Academic"
+        "Independent Newspaper Nigeria",
+        "Punch Newspapers"
       ],
       "effectiveCountries": 1,
-      "syndicated": true,
-      "ageHours": 0.3,
-      "score": 54.2,
-      "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNak9uNkVlZWpBVEthZWJVTjJ1ZzRLTmZVazhaY1ZnQk95c3RjWWo2bDlqdGVoV2I2bW5paHJkcUpvb2RONTB0ay1wNnNMY3NVbDF6eEtEMHR0SHBGZ0lfak5fQWJpZ0dDZkV4S1RSaU9FVzJ3VVlGeUJrOXlvMTMwYg?oc=5",
-      "fp": "unravelling and overcoming the thermodyn"
+      "syndicated": false,
+      "ageHours": 4.8,
+      "score": 54.1,
+      "confidence": 0.57,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd0VNX0FLbDgwOEV5cUtzSmhNaEpVOHpmVlVjMFVxcDJBZHE3dFh5X2lfTll0SU11Wlc5Q280ZGpoMVpIMEhvZGhBM2VhYUhiS21DWjdNb1hYNnhDQkcwZXVlZlpXNDYxclNyMUN6emhjcE05cWdDRzNsWXpqUnk1ZF80azRWN3dwYVBNR29RZm9DQ0FtVWE4WmZCcVQwc3JW?oc=5",
+      "fp": "arrives|excited|lagos|wizkid"
     },
     {
       "entity": "Daniel Ortega",
@@ -4495,22 +4419,7 @@
       "url": "https://es.wikipedia.org/wiki/Daniel_Ortega"
     },
     {
-      "entity": "Mosque shooting",
-      "source": "bluesky",
-      "phase": "SIGNAL",
-      "status": "PLATEAU",
-      "countries": [],
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 53.9,
-      "confidence": 0.57,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1f03f9fcc6fa"
-    },
-    {
-      "entity": "Flower and seed waste become plant-based fat replacers | Newswise",
+      "entity": "On this day in space! Dec. 13, 2012: China's Chang'e-2 spacecraft flies by asteroid Toutatis",
       "source": "googlenews",
       "phase": "BREAKING",
       "status": "PLATEAU",
@@ -4525,15 +4434,15 @@
       "articleCount": 4,
       "publisherCount": 1,
       "publishers": [
-        "Newswise"
+        "Space"
       ],
       "effectiveCountries": 1,
       "syndicated": true,
-      "ageHours": 0.5,
-      "score": 53.5,
+      "ageHours": 3.1,
+      "score": 53.8,
       "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTVh2WElMblRWYXBqWDM1d2xQa196eDFUb3Q0czNrVGNlLTVfOGIzVHFvbjk2Z2k3bVJGTlFGR2cxb3Rkc2I4RXNDUXJ3QXpvS0k5OTBHT2lQZEVlbXEzVVF0d3VvOU5rbkVZXzhwNGFyUzBFaTZIa1NjRTJwRzBoOG1HdEk3N0RrWTVudW9OVHU3UdIBkgFBVV95cUxOTVh2WElMblRWYXBqWDM1d2xQa196eDFUb3Q0czNrVGNlLTVfOGIzVHFvbjk2Z2k3bVJGTlFGR2cxb3Rkc2I4RXNDUXJ3QXpvS0k5OTBHT2lQZEVlbXEzVVF0d3VvOU5rbkVZXzhwNGFyUzBFaTZIa1NjRTJwRzBoOG1HdEk3N0RrWTVudW9OVHU3UQ?oc=5",
-      "fp": "newswise"
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb3ZnVnhVRHUxSHZ0Nzl2RXlqZWRpMzh6T09CbWE2U0tXcHpTRVJXdTVwRlNZRDRzeVRYRzRoYnVNV1c2a2tfWmxud253NWh4RHlkZVRwNk1pLUpSV0o1dXExXy1WUV9wbDBRSE56bksxUVBrSnlVc2NiZ2RMZ2lnRkxSWQ?oc=5",
+      "fp": "chang'e-2|china's|toutatis"
     },
     {
       "entity": "Tantara",
@@ -4550,28 +4459,68 @@
       "url": "https://id.wikipedia.org/wiki/Tantara"
     },
     {
-      "entity": "Geminid meteor shower weather forecast: Will skies be clear across the US on Dec. 13-14?",
-      "source": "googlenews",
-      "phase": "LOCAL",
-      "status": "DECAYING",
-      "countries": [
-        "IN",
-        "PK"
-      ],
-      "countryCount": 2,
+      "entity": "Sociedade Esportiva Palmeiras",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "PLATEAU",
+      "countryCount": 1,
       "newCountries": 0,
-      "articleCount": 2,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 53,
+      "confidence": 0.35,
+      "url": "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_Palmeiras"
+    },
+    {
+      "entity": "As AI advances, can we still rely on encryption to secure satellite communications? (op-ed)",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "PLATEAU",
+      "countries": [
+        "NG",
+        "PH",
+        "KE",
+        "MY"
+      ],
+      "countryCount": 4,
+      "newCountries": 0,
+      "articleCount": 4,
       "publisherCount": 1,
       "publishers": [
         "Space"
       ],
       "effectiveCountries": 1,
       "syndicated": true,
-      "ageHours": 12.6,
-      "score": 52.7,
+      "ageHours": 3.7,
+      "score": 52.8,
+      "confidence": 0.35,
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTF8xX1BPZkZDUk1xN05DYlZVU2RvQlpmbmtuSWRLVXliQTJTdkstT0hvdXZfX0xSQUJFa3M5M1pERDcyS0ZuT0tXRTNRQTBvdGNKM1lFNVRxblFFd1RYTDVPN2tiLUlEY005blNJX2VibjZMQW1PX1lVVjB2ZHJac0RGV1ZCb2pNbzdyeHFTYkVCQnNYYWpycmNDNzByU2F6Q194VDAtRnNXRUlsOEZTZk5TM3pIUWxaazBOUFkya0tyUG84ODhEZ0I3VzdfaUhYa2lDWg?oc=5",
+      "fp": "as ai advances, can we still rely on enc"
+    },
+    {
+      "entity": "Trump says Milwaukee mosque shooting ‘terrible thing’",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "DECAYING",
+      "countries": [
+        "IN",
+        "CA"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 2,
+      "publisherCount": 1,
+      "publishers": [
+        "Al Jazeera"
+      ],
+      "effectiveCountries": 1,
+      "syndicated": true,
+      "ageHours": 1.5,
+      "score": 52.3,
       "confidence": 0.79,
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTUlXaUt2ZmdSRnhtcEdlR0NhQXFIRVRtQzhHNTVKS2RPQWdoaFJhMk1qS2NrVFlBUUNoT0ZhYU9IcnlPLWdhQjYyWjBTMUhvaVFVajVmLWFSdXhDbkNkRkRhbzlVY3M5MWo4WGJObEFUdmxXbmFFcm9xdkhBcV9NRVBHeW41UnJIUGVJRVdzNlpCTE56aWNzQmg2c3VGX0tleVVHQ1lROUtGNk5tNHA1YzFZSldtTzA2azdSU0NpOVpWT293VkJaTkc3N1BHUQ?oc=5",
-      "fp": "geminid meteor shower weather forecast: "
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUkxOUWVJcTVsRmc5bG1HRm5OaktHWE4xeWV4YTFwZDFVRm82NlRqQmFIbkp1TkZsc196MmNPLUUtOHNhTVhYckwzdmM4c3RKWVZUcVpvOWJ1dHpXaWY4R3dNYmJmRjRJNUJXTnhtX0xoTVRoNVRtMTRVaGNWQlBkZEQ5aS1nSmg1UjlvZzBnVDdPaDcwRWtCLdIBngFBVV95cUxOaFc2dFBzNngwWHZkVUVGSC1QQzNUMTFIVGhJazFFRXVoSGxpQ0Q1MWFGY1MxNGhobkt4YWlTbFFrdHFlMzZ6Rm1SN1A0SkVMbEFpQnJ2c0R3NUh2Rmw3S1NLMm1zZ05lb2g1OE9YdnJBaWNUSkRXbW8xZ3ZqWlZWQ2xESFNqdmdMUFJXdnM1T3dRVUhmX2N5ZXBob3hKdw?oc=5",
+      "fp": "milwaukee"
     },
     {
       "entity": "Abel Ferreira",
@@ -4600,6 +4549,30 @@
       "score": 52.1,
       "confidence": 0.35,
       "url": "https://de.wikipedia.org/wiki/Lara_Trautmann"
+    },
+    {
+      "entity": "Sifuna to critics: Babu Owino and I are inseparable",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "PLATEAU",
+      "countries": [
+        "KE"
+      ],
+      "countryCount": 1,
+      "newCountries": 0,
+      "articleCount": 2,
+      "publisherCount": 2,
+      "publishers": [
+        "The Standard",
+        "The Star, Kenya"
+      ],
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 3,
+      "score": 51.8,
+      "confidence": 0.35,
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNR0tjQ2VzaENsdDA3NUR2a0pjdkhrOG9SQkxIb3lzcjZ2YU10ZUkwbjZTUHBpbnRkbk9pRllvREFGb1lTQjFYNjZVTXE0ZHB5TVU5b1VLZDhrSlVjNmIyZ2ZIaGtGOHh2b3NPdjFVbnRLaWt6c0VUSXZ6VlZKNkx6WFlaNmF2aUJ2M1oySnlmMm8ybDVFTEpHcTQxWGZNQXV2eHZ0ZnpiNnpMSlV4M09ZNmlrdWRSLVVDTjdUN0lXXzBzU1V1alE?oc=5",
+      "fp": "babu|owino"
     },
     {
       "entity": "Microdata (HTML)",
@@ -4644,20 +4617,6 @@
       "url": "https://it.wikipedia.org/wiki/Omicidio_di_JonBen%C3%A9t_Ramsey"
     },
     {
-      "entity": "Festival di Sanremo 2026",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 51.4,
-      "confidence": 0.57,
-      "url": "https://it.wikipedia.org/wiki/Festival_di_Sanremo_2026"
-    },
-    {
       "entity": "Ujjwal Nikam",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -4684,6 +4643,56 @@
       "score": 51.1,
       "confidence": 0.35,
       "url": "https://fr.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet"
+    },
+    {
+      "entity": "Sunday Preview – Astartes II is nearly here!",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "PLATEAU",
+      "countries": [
+        "GB",
+        "CA",
+        "IE"
+      ],
+      "countryCount": 3,
+      "newCountries": 0,
+      "articleCount": 3,
+      "publisherCount": 1,
+      "publishers": [
+        "Warhammer Community"
+      ],
+      "effectiveCountries": 1,
+      "syndicated": true,
+      "ageHours": 0.7,
+      "score": 51,
+      "confidence": 0.35,
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMHhhZTQyZnJxMXQxZW5BdFdKUDNON2hBQ2FiUDVRS3BJdkxxekQtZjVVV1JqcTZTRHg5ZHlVbTBYVjJEODBEeVNXQ05BcHJhc19yZUtsYnN1YWNpT0stVkpnU0ZXakhkN3BBNzZrWDgxMTBhVlRoaTF6ZWZUVHR0bTBxd2ROWElpWU11eVIxb1BCVmdqdVpxVXdDbzhhR1NCTkFnTQ?oc=5",
+      "fp": "astartes|preview"
+    },
+    {
+      "entity": "Today’s Wordle #2003 Hints, Clues And Answer For Sunday, December 13",
+      "source": "googlenews",
+      "phase": "LOCAL",
+      "status": "PLATEAU",
+      "countries": [
+        "GB",
+        "IN"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 2,
+      "publisherCount": 2,
+      "publishers": [
+        "Forbes",
+        "Mashable"
+      ],
+      "effectiveCountries": 2,
+      "syndicated": false,
+      "ageHours": 15.2,
+      "score": 51,
+      "confidence": 0.57,
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZlZaelNuUk16dmhkT1ZUNU9BcnVQWDRoeC1VNHZYN0UwbHJxSFdqNFlfNGFhWGVFcEl0RFRsZDRFLUFPMkllcTJvTDRRY0s4eU90S3FROTVkajdQUXlYVmxxQmFLZkJxS0tNODVqbFVvSXdOSF8xdnl2QnVPTWlLam5KVUhoRUxTa1BuOXdxWVIxNHV1YXlTOUtn?oc=5",
+      "fp": "answer|clues|hints|wordle"
     },
     {
       "entity": "Atentados del 11 de septiembre de 2001",
@@ -4714,6 +4723,20 @@
       "url": "https://it.wikipedia.org/wiki/Stefano_De_Martino"
     },
     {
+      "entity": "Bigg Boss (Hindi TV series) season 20",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "PLATEAU",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 50.5,
+      "confidence": 0.57,
+      "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20"
+    },
+    {
       "entity": "Téléphone (groupe)",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -4726,6 +4749,31 @@
       "score": 50.4,
       "confidence": 0.35,
       "url": "https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9phone_(groupe)"
+    },
+    {
+      "entity": "The Game Awards 2026: All Winners & Awards",
+      "source": "googlenews",
+      "phase": "LOCAL",
+      "status": "DECAYING",
+      "countries": [
+        "CA",
+        "MY"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 2,
+      "publisherCount": 2,
+      "publishers": [
+        "ESPN",
+        "Ground News"
+      ],
+      "effectiveCountries": 2,
+      "syndicated": false,
+      "ageHours": 15.4,
+      "score": 50.2,
+      "confidence": 0.57,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXdlVNRXktTGd4WFEyU2JpdjBTWFJfdGxrRmpFellaLV9aY0tGb3NYMlpKellHZERaSUE2dkNhZjh1OGQ0VVRCUTZZX19jUFZLQlV0ZWVvUDNhYWM?oc=5",
+      "fp": "awards|game|recap|senators"
     },
     {
       "entity": "Pulang Kampung (film)",
@@ -4742,7 +4790,7 @@
       "url": "https://id.wikipedia.org/wiki/Pulang_Kampung_(film)"
     },
     {
-      "entity": "ICE detention and family deportations",
+      "entity": "Democrats outline next Congress agenda",
       "source": "bluesky",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -4754,7 +4802,22 @@
       "ageHours": 12,
       "score": 50,
       "confidence": 0.35,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/604cdda49d6e"
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ddc7098ee99c"
+    },
+    {
+      "entity": "RFK Jr.'s measles outbreak response",
+      "source": "bluesky",
+      "phase": "SIGNAL",
+      "status": "DECAYING",
+      "countries": [],
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 50,
+      "confidence": 0.57,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1a14f3400967"
     },
     {
       "entity": "JSON-LD",
@@ -4771,20 +4834,6 @@
       "url": "https://en.wikipedia.org/wiki/JSON-LD"
     },
     {
-      "entity": "Hong Kong",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 49.9,
-      "confidence": 0.35,
-      "url": "https://id.wikipedia.org/wiki/Hong_Kong"
-    },
-    {
       "entity": "RDFa",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -4799,57 +4848,18 @@
       "url": "https://en.wikipedia.org/wiki/RDFa"
     },
     {
-      "entity": "Rosie O’Donnell Is Back in the U.S.: ‘It Feels Very Different Than It Did Before I Left’",
-      "source": "googlenews",
-      "phase": "LOCAL",
+      "entity": "PDC World Darts Championship 2027",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
       "status": "PLATEAU",
-      "countries": [
-        "CA",
-        "IE"
-      ],
-      "countryCount": 2,
+      "countryCount": 1,
       "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "Rolling Stone",
-        "The Irish Times"
-      ],
-      "effectiveCountries": 2,
+      "effectiveCountries": 1,
       "syndicated": false,
-      "ageHours": 13.9,
-      "score": 49.6,
+      "ageHours": 24,
+      "score": 49.7,
       "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR2ktMVhPZVpiS2FBbkJ2aUhoYnZFRV9lbFE0UWdROVg0QjAxR2FNblI3N0tFY1FGcml0dkVrcU9WZUVxNzk0TTFQODdxcWhKX3hOYWJ1U18xX01jS3pqclhJYk5qWERJdlRNbExuTHJSZFlBOGVUanFaREhpMEx4Z3puSDlwQkI3aHM0Mlpack45dWRpNWZBeWVmbFFWaXlmWVpEXzVxNA?oc=5",
-      "fp": "back|different|feels|odonnell"
-    },
-    {
-      "entity": "Killing of Jacky Jie Cai Liang",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "DECAYING",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 49.5,
-      "confidence": 0.79,
-      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
-    },
-    {
-      "entity": "Punch (monkey)",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "DECAYING",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 49.5,
-      "confidence": 0.79,
-      "url": "https://en.wikipedia.org/wiki/Punch_(monkey)"
+      "url": "https://de.wikipedia.org/wiki/PDC_World_Darts_Championship_2027"
     },
     {
       "entity": "3726 MDPL",
@@ -4878,6 +4888,20 @@
       "score": 49.3,
       "confidence": 0.35,
       "url": "https://it.wikipedia.org/wiki/Atreju_(manifestazione)"
+    },
+    {
+      "entity": "Daftar film Indonesia tahun 2026",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "DECAYING",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 49.3,
+      "confidence": 0.57,
+      "url": "https://id.wikipedia.org/wiki/Daftar_film_Indonesia_tahun_2026"
     },
     {
       "entity": "Ansel Adams",
@@ -4922,6 +4946,20 @@
       "url": "https://id.wikipedia.org/wiki/XNXX"
     },
     {
+      "entity": "Ethel Caterham",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "PLATEAU",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 48.8,
+      "confidence": 0.35,
+      "url": "https://en.wikipedia.org/wiki/Ethel_Caterham"
+    },
+    {
       "entity": "Sócrates (futebolista)",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -4936,6 +4974,46 @@
       "url": "https://pt.wikipedia.org/wiki/S%C3%B3crates_(futebolista)"
     },
     {
+      "entity": "Weight-loss drug patients seek treatment for ‘Ozempic breast’",
+      "source": "googlenews",
+      "phase": "LOCAL",
+      "status": "DECAYING",
+      "countries": [
+        "GB",
+        "AU",
+        "CA",
+        "IE"
+      ],
+      "countryCount": 4,
+      "newCountries": 0,
+      "articleCount": 4,
+      "publisherCount": 1,
+      "publishers": [
+        "The Guardian"
+      ],
+      "effectiveCountries": 1,
+      "syndicated": true,
+      "ageHours": 8.7,
+      "score": 48.5,
+      "confidence": 0.57,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTGFrTUYzT3lJRFRyRzI2TE9vM3luNzBqTTVlWm5lNDVUckF4X0syNnRSajQ2Sks5bzJoSlVjeVZPRS0xQnBrY3dKX0JCYmJMRXBMcUVwaFVnRTRfamdCWHJRb0hBamgweUd3NVdaWTFwcWR3YTZMOFVJb29wdUhrWjdIbjJMbldsMjdNNk5MSTlTZlhaYUxVaEhFS1RyMjNHZC1aVTdGOXE?oc=5",
+      "fp": "ozempic"
+    },
+    {
+      "entity": "2027 PDC World Darts Championship",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "PLATEAU",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 48.5,
+      "confidence": 0.35,
+      "url": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship"
+    },
+    {
       "entity": "Asesinato de JonBenét Ramsey",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -4948,30 +5026,6 @@
       "score": 48.4,
       "confidence": 0.35,
       "url": "https://es.wikipedia.org/wiki/Asesinato_de_JonBen%C3%A9t_Ramsey"
-    },
-    {
-      "entity": "Opposition coalition takes shape as Uhuru, Gachagua step up push against Ruto",
-      "source": "googlenews",
-      "phase": "LOCAL",
-      "status": "PLATEAU",
-      "countries": [
-        "KE"
-      ],
-      "countryCount": 1,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "The Standard",
-        "The Star, Kenya"
-      ],
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 6.6,
-      "score": 47.9,
-      "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWkd6TGhIZ1RnTHJ1UDM4MlRHcTVmbVBWdWY1RmZCX1pzVnRyWDZGVFVXQnlGZ1FSYzB2dXJjdkJoZzZUaVhVYXdhMnNzQmcxRG1MejY1dGNCQXllb0hBUk5wbXlvYl9jOXVyYUlPaU95elg0VWZPcWd3SEVURVBqdnJXMm1jT2RTTzc4M3Z2TE85YjhiVjBHcnBDcG5fNko1NENsbEppOEt2bGFlbWFQUzcyaDQxRlQwSWc?oc=5",
-      "fp": "gachagua|ruto|uhuru"
     },
     {
       "entity": "Yuri Alberto",
@@ -5002,20 +5056,6 @@
       "url": "https://de.wikipedia.org/wiki/Flora_H%C3%B6ner_zu_Altenschildesche"
     },
     {
-      "entity": "You Can See Everything",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "DECAYING",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 47.6,
-      "confidence": 0.57,
-      "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything"
-    },
-    {
       "entity": "Succederà questa notte",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -5042,6 +5082,31 @@
       "score": 47.4,
       "confidence": 0.35,
       "url": "https://it.wikipedia.org/wiki/Ilario_Monterisi"
+    },
+    {
+      "entity": "Honor X90 Pro Max may launch in January, featuring 13500 mAh battery",
+      "source": "googlenews",
+      "phase": "LOCAL",
+      "status": "PLATEAU",
+      "countries": [
+        "NG",
+        "MY"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 2,
+      "publisherCount": 2,
+      "publishers": [
+        "PhoneArena",
+        "Huawei Central"
+      ],
+      "effectiveCountries": 2,
+      "syndicated": false,
+      "ageHours": 14.1,
+      "score": 47.3,
+      "confidence": 0.35,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSnl1TGp6ZzgySm9PU09VUEc3aFhnbUR6RFpwNVdVa0I3N0E3UEVRMmd4OW5RaExPUmxJejRzUTFhc1Q1cElBZl9XMFdNRXlvRlBuSWJXUEFoVktoazhxbkhlZThBanhDeGhwT3JnVlpWQk5HSUNfNUpOMGFid0JuMXd2S1FSUVRZa3ZYSERLWHhTVzhaSXhUeEhrMTllWThSOXc?oc=5",
+      "fp": "max|pro|x90"
     },
     {
       "entity": "22simba",
@@ -5100,30 +5165,6 @@
       "url": "https://de.wikipedia.org/wiki/Leony"
     },
     {
-      "entity": "Incumbent GPS cements Sarawak dominance with landslide state election win",
-      "source": "googlenews",
-      "phase": "LOCAL",
-      "status": "DECAYING",
-      "countries": [
-        "SG",
-        "MY"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 1,
-      "publishers": [
-        "CNA"
-      ],
-      "effectiveCountries": 1,
-      "syndicated": true,
-      "ageHours": 13,
-      "score": 46.8,
-      "confidence": 0.57,
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ2NoOWdMN0g2SUNENENmNFpXOUZVQUQxOGJoQzJUTDgta21DVXdISlQxeUxYTnd1TWl2TG1ZTDNXVHdfdVA5RFBDZW9RYVR6czVMX0FRS25RRk5LU2NJekVrYkpMRHQ3OElRUndIX0NfZENxQ1V1ZWw3WGFpVnMzdkp2Vzg5YzhzdWdFUkFmWWtvN05VZzdrV2w4VEhKbW1tLUhZRFVqOFJGQ0x6TmFn?oc=5",
-      "fp": "gps|sarawak"
-    },
-    {
       "entity": "Justin Timberlake",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -5152,33 +5193,28 @@
       "url": "https://fr.wikipedia.org/wiki/N'oubliez_pas_les_paroles_!"
     },
     {
-      "entity": "Processing a 10-billion-pixel picture: How the Roman Space Telescope's gorgeous images are made",
+      "entity": "Badminton: Men's doubles pair Yi Sheng-Yi Bo complete Malaysia's clean sweep at Odisha Masters",
       "source": "googlenews",
-      "phase": "LOCAL",
+      "phase": "BREAKING",
       "status": "PLATEAU",
       "countries": [
-        "US",
-        "GB",
-        "IN",
-        "IE",
-        "PK"
+        "MY"
       ],
-      "countryCount": 5,
+      "countryCount": 1,
       "newCountries": 0,
-      "articleCount": 6,
-      "publisherCount": 3,
+      "articleCount": 2,
+      "publisherCount": 2,
       "publishers": [
-        "Space",
-        "Science Daily",
-        "The Navhind Times"
+        "The Star",
+        "NST Online"
       ],
-      "effectiveCountries": 3,
-      "syndicated": true,
-      "ageHours": 7,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 5.9,
       "score": 46.5,
       "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjRCTmVsQ2Zhd1BnSi1VZ3MtWXMzUVg4cDF6SzFhTTRiUmpDZldlR3VZLUh3c2ZSV1JEU3djeXBZYU5zcGF0XzhNZVFJWUFrd0p6LWVyZVg5TTlnZTdxb3B5ekY3UldXMXZCdkFZQlFBZS1MSXZXMFVKa0xXVVh6V3JrbExCVHN4MmZ4bkRNUmFGMW5lTTVrdkdyRGRkeEdvcXB0Y3IzWDhkQm1TQ2JveDY1bjJtWVd4LTc3Wno5YWd1bDg?oc=5",
-      "fp": "roman|space|telescope|telescope's"
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbERsVGR1OXE0eEdieEZIT2N6eS1Nbk5GSEtYVDJQZDNSNDJxNXk5amNHd1Yxa1pHSmdCR2hrTWY3Y3RJQUdFTzVkVm1xWDRlUklBU2hiRi02OHlXZTYwc2hUOHBrVklJQm5ETUxLNW05X1VRMGtQdGVyLWdFVjktWEhDSzZBTjItcVM4a09iYVUzYVY4UlZKb1Y1Zl9sQkNGTEo2ZkhyV3hDbVpYNkQyYUlNeWhPc2FEd1RHY2RpZEtjdkRFRHY2RFh6Y3lJUy11bzJiWFl0a00?oc=5",
+      "fp": "malaysia's|men's|odisha|sheng-yi"
     },
     {
       "entity": "Romano Floriani Mussolini",
@@ -5195,6 +5231,21 @@
       "url": "https://it.wikipedia.org/wiki/Romano_Floriani_Mussolini"
     },
     {
+      "entity": "Jake Lang chased out of Milwaukee",
+      "source": "bluesky",
+      "phase": "SIGNAL",
+      "status": "DECAYING",
+      "countries": [],
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 46.3,
+      "confidence": 0.79,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/16f7beef6b23"
+    },
+    {
       "entity": "John Bennett Ramsey",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -5209,7 +5260,7 @@
       "url": "https://en.wikipedia.org/wiki/John_Bennett_Ramsey"
     },
     {
-      "entity": "Israel's treatment of Palestinians",
+      "entity": "Data center ballot measures",
       "source": "bluesky",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -5221,7 +5272,7 @@
       "ageHours": 12,
       "score": 46.2,
       "confidence": 0.35,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5be02bdad3f4"
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a56eadca42c5"
     },
     {
       "entity": "Ginette Kolinka",
@@ -5252,6 +5303,20 @@
       "url": "https://es.wikipedia.org/wiki/Blanca_Su%C3%A1rez"
     },
     {
+      "entity": "Festival di Sanremo 2026",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "PLATEAU",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 45.9,
+      "confidence": 0.35,
+      "url": "https://it.wikipedia.org/wiki/Festival_di_Sanremo_2026"
+    },
+    {
       "entity": "From",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -5264,6 +5329,21 @@
       "score": 45.9,
       "confidence": 0.35,
       "url": "https://it.wikipedia.org/wiki/From"
+    },
+    {
+      "entity": "Israel's treatment of Palestinians",
+      "source": "bluesky",
+      "phase": "SIGNAL",
+      "status": "DECAYING",
+      "countries": [],
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 45.8,
+      "confidence": 0.57,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5be02bdad3f4"
     },
     {
       "entity": "A Praça É Nossa",
@@ -5336,20 +5416,6 @@
       "url": "https://pt.wikipedia.org/wiki/Leila_Pereira"
     },
     {
-      "entity": "Bigg Boss (Hindi TV series) season 20",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 45.1,
-      "confidence": 0.35,
-      "url": "https://en.wikipedia.org/wiki/Bigg_Boss_(Hindi_TV_series)_season_20"
-    },
-    {
       "entity": "Roman Kolinka",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -5392,30 +5458,6 @@
       "url": "https://en.wikipedia.org/wiki/Cameron_Diaz"
     },
     {
-      "entity": "Fundraiser for family of Chinese chef killed on NYC subway tops US$12 million",
-      "source": "googlenews",
-      "phase": "LOCAL",
-      "status": "DECAYING",
-      "countries": [
-        "SG",
-        "MY"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 1,
-      "publishers": [
-        "CNA"
-      ],
-      "effectiveCountries": 1,
-      "syndicated": true,
-      "ageHours": 7.4,
-      "score": 44.8,
-      "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcTFPUjY2dUpmZTFvUmZRamd3SE5VZ2FnYUViZlRmcDU4dDdrdUs0WlVSQklkR09oLUpxRVM2cDdteG1RRzcyQ0lINmw1N19JbmlROWMzdW5BR0MxWFlPYVRYZDR0YnJfN0xfRTd6alg5eDRiMzl4SEhaWGhhNVRpSUdVNVpYSERhYzEwNVV1VmE?oc=5",
-      "fp": "chinese|nyc|us12"
-    },
-    {
       "entity": "Callista Arum",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -5430,7 +5472,7 @@
       "url": "https://id.wikipedia.org/wiki/Callista_Arum"
     },
     {
-      "entity": "Avengers: Doomsday",
+      "entity": "Killing of Jacky Jie Cai Liang",
       "source": "wikipedia",
       "phase": "CONFIRMED",
       "status": "DECAYING",
@@ -5441,21 +5483,7 @@
       "ageHours": 24,
       "score": 44.7,
       "confidence": 0.57,
-      "url": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
-    },
-    {
-      "entity": "Gadi Eisenkot",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "DECAYING",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 44.7,
-      "confidence": 0.57,
-      "url": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
+      "url": "https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang"
     },
     {
       "entity": "Benjamin Netanyahu",
@@ -5500,20 +5528,6 @@
       "url": "https://es.wikipedia.org/wiki/Benjam%C3%ADn_Netanyahu"
     },
     {
-      "entity": "William Rodríguez",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "DECAYING",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 44.7,
-      "confidence": 0.57,
-      "url": "https://es.wikipedia.org/wiki/William_Rodr%C3%ADguez"
-    },
-    {
       "entity": "James Bond",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -5556,6 +5570,20 @@
       "url": "https://id.wikipedia.org/wiki/Wakil_Presiden_Indonesia"
     },
     {
+      "entity": "Indonesia",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "DECAYING",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 44.7,
+      "confidence": 0.57,
+      "url": "https://id.wikipedia.org/wiki/Indonesia"
+    },
+    {
       "entity": "Daftar Wakil Presiden Indonesia",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -5568,6 +5596,20 @@
       "score": 44.7,
       "confidence": 0.57,
       "url": "https://id.wikipedia.org/wiki/Daftar_Wakil_Presiden_Indonesia"
+    },
+    {
+      "entity": "Menteri Pertanian Indonesia",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "DECAYING",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 44.7,
+      "confidence": 0.57,
+      "url": "https://id.wikipedia.org/wiki/Menteri_Pertanian_Indonesia"
     },
     {
       "entity": "Pemilihan Wakil Presiden Indonesia 2026",
@@ -5584,6 +5626,20 @@
       "url": "https://id.wikipedia.org/wiki/Pemilihan_Wakil_Presiden_Indonesia_2026"
     },
     {
+      "entity": "Daftar Menteri Pertanian Indonesia",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "DECAYING",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 44.7,
+      "confidence": 0.57,
+      "url": "https://id.wikipedia.org/wiki/Daftar_Menteri_Pertanian_Indonesia"
+    },
+    {
       "entity": "Patsy Ramsey",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -5598,30 +5654,6 @@
       "url": "https://en.wikipedia.org/wiki/Patsy_Ramsey"
     },
     {
-      "entity": "Watch an exclusive clip from NOVA's new Vera C. Rubin Telescope special, 'Universe in Motion' (video)",
-      "source": "googlenews",
-      "phase": "LOCAL",
-      "status": "DECAYING",
-      "countries": [
-        "US",
-        "CA"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 1,
-      "publishers": [
-        "Space"
-      ],
-      "effectiveCountries": 1,
-      "syndicated": true,
-      "ageHours": 14.6,
-      "score": 44.5,
-      "confidence": 0.57,
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ1pCSzMyeGlPNTBmWEhTeXZOLTlOR09yNmw1NnA1czVyaGN6TURUNFdGbTVVWThvNTQxc2hQdFBkU01WNXhLZzRIQ0h0a05CMXRGcVpaZFdjSFhtRy1jVXhOd1d0dURBV3NsTFY0bVBlcHV5R2VNNlZHMkd2QkJISkFyTU9id1pISXVzRzVXaGt5OGF4LVVQWFlvbHNRU3k3T21JOWVCbDlMRXdhb0Y1RHhQNlZYNjRXZmRnUEtfc3RFMEhI?oc=5",
-      "fp": "nova's|rubin|telescope|vera"
-    },
-    {
       "entity": "Paulo Henrique Ganso",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -5634,21 +5666,6 @@
       "score": 44.4,
       "confidence": 0.35,
       "url": "https://pt.wikipedia.org/wiki/Paulo_Henrique_Ganso"
-    },
-    {
-      "entity": "Death of Olivia Kim Quinn",
-      "source": "bluesky",
-      "phase": "SIGNAL",
-      "status": "DECAYING",
-      "countries": [],
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 44.3,
-      "confidence": 0.35,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/713a8141eaf7"
     },
     {
       "entity": "Jepang",
@@ -5693,42 +5710,52 @@
       "url": "https://id.wikipedia.org/wiki/Yandex"
     },
     {
-      "entity": "Daftar film Indonesia tahun 2026",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "DECAYING",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 44,
-      "confidence": 0.35,
-      "url": "https://id.wikipedia.org/wiki/Daftar_film_Indonesia_tahun_2026"
-    },
-    {
-      "entity": "UK skilled worker visa: Govment say number of occupations wey employers fit use recruit foreign workers don drop",
+      "entity": "US mosque gunman ‘inspired by Rupert Lowe report on grooming gangs’",
       "source": "googlenews",
-      "phase": "LOCAL",
+      "phase": "BREAKING",
       "status": "DECAYING",
       "countries": [
-        "NG",
-        "KE"
+        "US",
+        "GB"
       ],
       "countryCount": 2,
       "newCountries": 0,
       "articleCount": 2,
       "publisherCount": 1,
       "publishers": [
-        "BBC"
+        "The Guardian"
       ],
       "effectiveCountries": 1,
       "syndicated": true,
-      "ageHours": 9.7,
-      "score": 43.7,
+      "ageHours": 0.4,
+      "score": 44,
       "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZNG04ZGZWTlFiRHctT0xackU4YUw0aHc4ZHhWU01LS2k5TEg1OE05d3p6VFlMU0ZkclZ2SzM1UEZhLXJiNHF2UnFLZldYajFVSTdPRGpfeTk0aVpxaUHSAWNBVV95cUxQQW5LSUNBSnMzMFRBdkdXbE9qVXV5SkU3TXlEZDNNVjQ4MlBWWTFzSnduRm9pelNfRjZEYWNtSGc0THdEQmozZEpGZmgxS2hGSlN4c2xMNHRfdE5SdU1QYXVuRzQ?oc=5",
-      "fp": "govment"
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT011eWRUWXNDa0EwRm5Oc3dic1M5WkY3VUdNOGQyYXdfeUpQZUNTclBMcmNvdUJhY3NOc1pyNFd3cGlBV3Iwc1N4cl9VTFBYVlI5cjRJNVJBY04zOWRXTElmbEhoaHhyUWNLS1NXXzJlRjZXSnlLVnhiaTZscnRxTmRfYmFHb3k3TVZIcTNPQy1oQVJ0b2dOZ3cwRXdpTldJS2pILTMwOEMwQ3pIWGJpcnI5dzY?oc=5",
+      "fp": "lowe|rupert"
+    },
+    {
+      "entity": "Netanyahu says 'We've only just begun' after protest ends in violence",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "DECAYING",
+      "countries": [
+        "US",
+        "PK"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 2,
+      "publisherCount": 1,
+      "publishers": [
+        "Reuters"
+      ],
+      "effectiveCountries": 1,
+      "syndicated": true,
+      "ageHours": 4.3,
+      "score": 43.8,
+      "confidence": 0.57,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5",
+      "fp": "netanyahu says 'we've only just begun' a"
     },
     {
       "entity": "Killing of JonBenét Ramsey",
@@ -5829,6 +5856,30 @@
       "url": "https://id.wikipedia.org/wiki/XHamster"
     },
     {
+      "entity": "6 Killed, 1 Injured After Military Helicopter Crashes In Indonesia",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "DECAYING",
+      "countries": [
+        "IN",
+        "PK"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 2,
+      "publisherCount": 1,
+      "publishers": [
+        "NDTV"
+      ],
+      "effectiveCountries": 1,
+      "syndicated": true,
+      "ageHours": 4.8,
+      "score": 42.9,
+      "confidence": 0.57,
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOck5RaktBSjRLaGxkRno3VHFUQi16LUhiSUFzV3JId3BmYkw1X3NyWF9SNC1MNlhRNlBiNzd2V294NXl1aUFRZVQ0MERwTEExTjhzbWU4VDRiQ1FLQllFb25IcU9LNXBYaUY1UXhseTZDeGo2N0FPelZLeklVWGFudnVNblVuX1pJTDVmYXhTV3hPZi1hNm8tSDM4S2NGRHFxUjFFaUVxZGVrQdIBsgFBVV95cUxQdHVRaFAtRHN1SC1OeTZUQzJFT1dBT2phZThyNHpqbTlEREpOcEw2bWxoUFRhZ1EwRUp0ZTFIN0RyVE96MTNucWQzWEVWaktvazVDQWozcGJRanNYc0xsMDUzaHNodWlNU1pnMHR0YzJNYjgxTjlKaDBxTzBTN3FEWXVVS2xQMHNoTVdpRmdJVlFzXzJ4TXRQengxUnlFUkVIcnVTRDFBQXp3cGVxdUlBUnNB?oc=5",
+      "fp": "helicopter|injured|killed|military"
+    },
+    {
       "entity": "Manuela Schwesig",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -5857,6 +5908,21 @@
       "url": "https://es.wikipedia.org/wiki/Javier_Rey"
     },
     {
+      "entity": "Mark Kelly Pentagon discipline case",
+      "source": "bluesky",
+      "phase": "SIGNAL",
+      "status": "DECAYING",
+      "countries": [],
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 42.7,
+      "confidence": 0.35,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/467f96aa3fab"
+    },
+    {
       "entity": "Kategori:Articles with hatnote templates targeting a nonexistent page",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -5871,34 +5937,18 @@
       "url": "https://id.wikipedia.org/wiki/Kategori%3AArticles_with_hatnote_templates_targeting_a_nonexistent_page"
     },
     {
-      "entity": "Canada's new climate plan",
-      "source": "bluesky",
-      "phase": "SIGNAL",
+      "entity": "You Can See Everything",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
       "status": "DECAYING",
-      "countries": [],
       "countryCount": 1,
       "newCountries": 0,
       "effectiveCountries": 1,
       "syndicated": false,
-      "ageHours": 12,
-      "score": 42.4,
+      "ageHours": 24,
+      "score": 42.5,
       "confidence": 0.35,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/500832b69b2c"
-    },
-    {
-      "entity": "Unseasonably warm December weather",
-      "source": "bluesky",
-      "phase": "SIGNAL",
-      "status": "DECAYING",
-      "countries": [],
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 42.4,
-      "confidence": 0.79,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c9634d91195a"
+      "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything"
     },
     {
       "entity": "Changer l'eau des fleurs (film)",
@@ -5985,6 +6035,36 @@
       "url": "https://en.wikipedia.org/wiki/Eetha"
     },
     {
+      "entity": "Home Christmas tree decorating",
+      "source": "bluesky",
+      "phase": "SIGNAL",
+      "status": "DECAYING",
+      "countries": [],
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 41.8,
+      "confidence": 0.57,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bb38da16a219"
+    },
+    {
+      "entity": "Dario Amodei consults his horse",
+      "source": "bluesky",
+      "phase": "SIGNAL",
+      "status": "DECAYING",
+      "countries": [],
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 41.8,
+      "confidence": 0.57,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/67f1ad128312"
+    },
+    {
       "entity": "Ficheiro:Youtube logo.png",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -6041,6 +6121,30 @@
       "url": "https://de.wikipedia.org/wiki/James_Blunt"
     },
     {
+      "entity": "Tuning the interaction of a ParA-type ATPase with its partner protein separates bacterial organelle positioning from partitioning",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "DECAYING",
+      "countries": [
+        "KE",
+        "MY"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 2,
+      "publisherCount": 1,
+      "publishers": [
+        "Nature"
+      ],
+      "effectiveCountries": 1,
+      "syndicated": true,
+      "ageHours": 1.8,
+      "score": 41.4,
+      "confidence": 0.35,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jWVAwTGp5SjcycHdTbVdZTlppYl9QWE1Qb3IzbTVzd0pNRUV2MWhHbUNjdDN4Q1AtS0VZenNMQjZCeEVIZEl0TzZTSlpDTW1MaUxhYURBWEVZdVMyMDFz?oc=5",
+      "fp": "atpase|para-type"
+    },
+    {
       "entity": "Istimewa:Pencarian",
       "source": "wikipedia",
       "phase": "CONFIRMED",
@@ -6053,73 +6157,6 @@
       "score": 41.3,
       "confidence": 0.35,
       "url": "https://id.wikipedia.org/wiki/Istimewa%3APencarian"
-    },
-    {
-      "entity": "RK-55",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "DECAYING",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 41.3,
-      "confidence": 0.35,
-      "url": "https://id.wikipedia.org/wiki/RK-55"
-    },
-    {
-      "entity": "Measles cases surpass 7,000 in the US with infections confirmed in 45 states: CDC - ABC News",
-      "source": "googlenews",
-      "phase": "LOCAL",
-      "status": "DECAYING",
-      "countries": [
-        "US",
-        "AU"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "Breaking News, Latest News and Videos",
-        "ABC Audio Digital Syndication"
-      ],
-      "effectiveCountries": 2,
-      "syndicated": false,
-      "ageHours": 28.6,
-      "score": 41.2,
-      "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUk5wZ3g3YkdZNW0zZzVBSU1vMXBBWGFmYWxrd0hXSWxzVzg0TkdQbEVWb2otbXBpc25iTExxeVhBSEpVamtPRXc3MHRtNXBCZ1pMMVNGZk42bGZjY0ROcDFGbDJjaVRPelN4WFl4dUM4SXZzMlFGWkxGTWpPSWxSd0YyVmZQcUVLX3plOTQ3WFlCa1NHcDVIdmhLdzZvbzZq0gGmAUFVX3lxTE5YcFZMeDZ1TkdveVZnTk4tdTJIU0JlY1p1SlRHdERZZTZQLXlPUzkwUExMZkp5N0V4M2JNY0pJU1AwbHM3MHEtdVIyUU9ubDR0UDJXYmY1aEdxRGcwWjlFNVRYWGRmblhkT0VoUk9mZWJSNWxpdEo1Q05GaExzcnJVWFkyY0duSlBBN2pCTDdaemN6bGZ1bUhvNzNkYTRCQU1HaDRIQ0E?oc=5",
-      "fp": "abc|cdc"
-    },
-    {
-      "entity": "Leïla Bekhti",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "DECAYING",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 41.2,
-      "confidence": 0.35,
-      "url": "https://fr.wikipedia.org/wiki/Le%C3%AFla_Bekhti"
-    },
-    {
-      "entity": "Maatrubhumi: May War Rest in Peace",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "DECAYING",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 41,
-      "confidence": 0.35,
-      "url": "https://en.wikipedia.org/wiki/Maatrubhumi%3A_May_War_Rest_in_Peace"
     }
   ]
 }
