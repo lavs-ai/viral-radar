@@ -1,28 +1,30 @@
 {
-  "takenAt": "2026-12-18T18:31:12.043Z",
+  "takenAt": "2026-12-18T22:32:55.094Z",
   "watchedCountries": 14,
   "spreading": [
     {
       "entity": "‘Avengers: Doomsday’ Breaks Box Office Record With $75 Million in Previews, Beating ‘Spider-Man: Brand New Day’",
       "source": "googlenews",
       "phase": "BREAKING",
-      "status": "PLATEAU",
+      "status": "IGNITION",
       "countries": [
         "US",
+        "CA",
         "PK"
       ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
+      "countryCount": 3,
+      "newCountries": 1,
+      "articleCount": 3,
+      "publisherCount": 3,
       "publishers": [
         "Variety",
-        "The Independent"
+        "IndieWire",
+        "ComicBook.com"
       ],
-      "effectiveCountries": 2,
+      "effectiveCountries": 3,
       "syndicated": false,
-      "ageHours": 2.6,
-      "score": 85.1,
+      "ageHours": 5.9,
+      "score": 100,
       "confidence": 1,
       "category": null,
       "why": null,
@@ -31,40 +33,69 @@
       "fp": "box|breaks|doomsday|office"
     },
     {
-      "entity": "Luigi Mangione sentencing live updates: Feds seek life for UnitedHealthcare CEO killing",
+      "entity": "The super El Niño is spurring an ‘unprecedented’ surge of CO2 in Earth’s atmosphere",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "CLIMBING",
+      "countries": [
+        "GB",
+        "ZA",
+        "NZ",
+        "MY"
+      ],
+      "countryCount": 4,
+      "newCountries": 0,
+      "articleCount": 4,
+      "publisherCount": 1,
+      "publishers": [
+        "Nature"
+      ],
+      "effectiveCountries": 1,
+      "syndicated": true,
+      "ageHours": 4.6,
+      "score": 72.5,
+      "confidence": 0.35,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IajBCSTVqbEI1b3haMjJ2VU5fbk13azczWEdWTFlTXzRkUWlxVUdjM1FuREhaNnZMSWp3NVBmUFpXVDA3cmFDOWsySFc3b3pXN1FZNUpkcDBWMzRjdHJr?oc=5",
+      "fp": "co2|earths|niño"
+    },
+    {
+      "entity": "Dune Part Three box office collection day 1: Timothee Chalamet film swept away by Doomsday craze, opens at just ₹6 crore | Hollywood",
       "source": "googlenews",
       "phase": "BREAKING",
       "status": "PLATEAU",
       "countries": [
-        "US",
-        "GB"
+        "IN",
+        "CA"
       ],
       "countryCount": 2,
       "newCountries": 0,
       "articleCount": 2,
       "publisherCount": 2,
       "publishers": [
-        "ABC7 New York",
-        "BBC"
+        "Hindustan Times",
+        "The New York Times"
       ],
       "effectiveCountries": 2,
       "syndicated": false,
-      "ageHours": 0.3,
-      "score": 81.2,
-      "confidence": 0.79,
+      "ageHours": 5.8,
+      "score": 70.3,
+      "confidence": 1,
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmtzM01JSFp4dHJwZ0xvYUoyRExvSTFqLUFtNGFHWjBURFNKNHpoM0hXYmxXVmZsc0l1T1ZuNTkwV2JmRWFmRDVQTUhsNlNmX3N6czNEa0h5Y25JNlAzZ3Z3d3JBSHdycHhaTFhUUmhtTGpRQUlNUlBpRjBfVHZzY2ZtV2psMWJEanRTLUt2aGlnVC1T?oc=5",
-      "fp": "ceo|feds|mangione|unitedhealthcare"
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPSXVYeTY1TGthUElYcEhqNHNsaGdWSS1QQUR6enRBWmRoZHM5X1pTdHBFVlRfTEI4SmJRYTBXdXowMXBsclhsYzRJZE1zLUN1ZzFTVE1ncUk5M19UM3lUWVl2STJRUF9YSmwza011c3JtOVJMMVJXU3FGajI3MU9CU2tEbXdyX2FxbGljTE1RM2VhMWl5Y3hENjVBTXRYYXJUNkVyZEdkbFQtblk2UU4xd1VuT1JRdUF3LWlPSmFCU0dQcG41QnpoV3NacWhOVldxaWJ6ekVjd296TXQ1Z0pCNmpqTDVvYko1T05rcWZjTk5tUnNyZ0hkajZhbkc0T1dWazlaX05qU2MtU3BwRGI0cnVLVEhZTS1JbGc5NlNR0gGjAkFVX3lxTE5yUWlESGhPQ3VjSEIyNHV0SVdQVUZCSUh4VW1kVWxRbC1vWjRwZDJzRnJTZjRPUUticW9SeXZHZWp0cmlxaEZ6OUN3ZUFBZ1Z6MDVFaEcyTUNSOXBWLU16V0VwekVrQWtpZ2JEcnBxcjk1dWVuS3dUVnJKdnJpSnBLQnByNlU4d2J1d0ZYLVA3TjRKbFZsekhBMGdPNDV6MzdCSnNuWDZ1TGFVYlFnNG5obDVidkZDQlBkU1FlODhpTmk0ZmFiRnY0UzBYR3ZnRWFnRjhySkpNT0Z1QjFQbHY0T0U2Z0lZdm52WWFhUDNiTVJrbFhNNnFGYjkwRG1HTjFxaUxXVC1OWTBHVzg5R2k2dnJaOTA0Q1V0Y2RoRHV6MFlfRQ?oc=5",
+      "fp": "chalamet|doomsday|part|timothee"
     },
     {
-      "entity": "GOP-led Congress decisively overrides Trump’s veto on Epstein files bill",
+      "entity": "Tommy Tuberville votes to sustain Donald Trump’s veto of Epstein files bill",
       "source": "googlenews",
       "phase": "BREAKING",
       "status": "PLATEAU",
       "countries": [
-        "NZ",
+        "AU",
         "KE"
       ],
       "countryCount": 2,
@@ -72,59 +103,81 @@
       "articleCount": 2,
       "publisherCount": 2,
       "publishers": [
-        "The Washington Post",
-        "The Guardian"
+        "Alabama Reflector",
+        "The Economist"
       ],
       "effectiveCountries": 2,
       "syndicated": false,
-      "ageHours": 3.2,
-      "score": 76.1,
+      "ageHours": 2.7,
+      "score": 69.9,
       "confidence": 0.79,
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlc1YS15T1U5Z0w2dGZPaGg4cFpaWExtWmhuU3hqMzR2dzl1UnVwWTEzNThEZ3JPZHBjNHF0OGlYelNZbkdTYm1sV29CSDc4akpnUXlrLWFNelZ1dDZjUmhSN211LXlVS0NwLXVidDZDclZWNDBKalpMYi1WdEV4RndBV2w2MmxpenozMkYzOEpkUDcwZV9iYXlnc3c0ZHpPX2s2ZE56ZHVvZDI0WDVVcklNZw?oc=5",
-      "fp": "congress|epstein|trumps"
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa2J5X3J6M1hUY0pLcE1kV2xja1pROWQ4YXR0YV9KdENpdWhsdUFfdk9lTVJNci1pSWYtOHdLWnlfVkhYaE9RQW9yMnZVbU1wLUhkcFNjejJ3OC1aN3BnUjgyck9aYWZvOEZKbmdOTEtNU2l3QzJuU0RiMEJIUmJ6MXMzdE04cW9sX0M2WUxXbWZTNkdZeUNfVExPQ2xUaFJzdmE4eEkwMUtMRUNpaW9LNnVvRDZaQQ?oc=5",
+      "fp": "donald|epstein|trumps|tuberville"
     },
     {
-      "entity": "Okorocha Drags Uzodimma, APC, INEC to Supreme Court over Imo West Senatorial Ticket",
+      "entity": "Britain can't be a 'museum state', says Burnham on Lords plans",
       "source": "googlenews",
       "phase": "BREAKING",
-      "status": "CLIMBING",
+      "status": "PLATEAU",
+      "countries": [
+        "GB",
+        "PK"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 2,
+      "publisherCount": 2,
+      "publishers": [
+        "The Guardian",
+        "BBC"
+      ],
+      "effectiveCountries": 2,
+      "syndicated": false,
+      "ageHours": 0.7,
+      "score": 68,
+      "confidence": 0.57,
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNE96SEFNOHVnbmxFV1IzLUM2ellidFFReHh5enVrLTVOU25OTVo0b0g3bFV6bGV3U0ZtVnhqeGxnaXRuM01TX0NXZ1BmRktWTzMzeTB2eDFEV1lEZFdIMm0wUTRwRFlBSVlTejF1eG4waEM3cXBFMTRMd2RTalMwc2hsc3JOZlJyNVEwUmFxaG1JbkxwTUlnZUlkazA5MmlBVUp3dnNBQQ?oc=5",
+      "fp": "burnham|charless|lords"
+    },
+    {
+      "entity": "007: First Light 2 Is Officially In Development As James Bond Sequel Gets Greenlit",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "PLATEAU",
       "countries": [
         "US",
-        "CA",
-        "NG"
+        "GB",
+        "PK"
       ],
       "countryCount": 3,
       "newCountries": 0,
       "articleCount": 3,
       "publisherCount": 3,
       "publishers": [
-        "AP News",
-        "CBC",
-        "The Guardian Nigeria News"
+        "Kotaku",
+        "BBC",
+        "The Guardian"
       ],
       "effectiveCountries": 3,
       "syndicated": false,
-      "ageHours": 0.5,
-      "score": 75.2,
+      "ageHours": 4.4,
+      "score": 67.7,
       "confidence": 0.35,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUoyeTBySkJEY2ZDeHR3bENwUUhfOFdKU1EtVkJ2YlBZcWZ5UmVyekFaQTdzTFQ0RzRISFVRQ2VnTXV3VWhsQTZTcnBpTExsWXZKXzVFWGZvWklrQzNvUGx6S0ZvUXBYMzBBaExteEN6UmlJcWVoaC1TUjJrQXF5NFFaSExFd2twQm9RTWgwZllwRGxnd3UtUk0wQzc5SnhnMHRQVjhkbw?oc=5",
-      "fp": "black|court|quebec|supreme"
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVDJaNVFNbk9uR3BVcUdpSjYzQ2o4U3VYczEzZXVJbm43aE10TVdjWmZMdUtKSExCekxSbl9Qczd1VFFpX0dBVkpJZjVyaGRTOWVzZUtQY2FzWGN3RUhsTDdJZlVhZUo5RFJfSEQ5WTM3UWNCcjdxMkpoSS1YcEVhNkdhYUVmR3JrTlNoWW5PVll3VU11aVpURmdleU1TTGxfWE9CZVFzbWtGa0k1b3hUZGVQcGpDejVNN2dlWUpaSVBQbFZ4MTg5b2h3?oc=5",
+      "fp": "development|james|light|officially"
     },
     {
-      "entity": "\"More attractive than 90 per cent of clubs\": Mauricio Pochettino backs Manchester United's appeal",
+      "entity": "‘I know Pochettino well’ – Arteta confident Man Utd won’t be relegated",
       "source": "googlenews",
       "phase": "BREAKING",
-      "status": "CLIMBING",
+      "status": "PLATEAU",
       "countries": [
         "GB",
-        "SG",
-        "NG"
+        "NG",
+        "KE"
       ],
       "countryCount": 3,
       "newCountries": 0,
@@ -132,151 +185,97 @@
       "publisherCount": 3,
       "publishers": [
         "The Guardian",
-        "ESPN Singapore",
-        "Goal.com"
+        "Vanguard News",
+        "Breaking News, Latest News and Videos"
       ],
       "effectiveCountries": 3,
       "syndicated": false,
-      "ageHours": 1,
-      "score": 73.9,
+      "ageHours": 5,
+      "score": 66.5,
       "confidence": 0.35,
-      "category": null,
-      "why": null,
-      "angle": null,
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY0R5U3dkeHJPUHh5eDZGY19kQTZsNW11OXBzWDJaQkliWFN0RWJoREhxVnRCeTZmRU9tcHJ6NHJONHhiWC00WlZXODRFMEpBbGRpdklWVTZiOHZZYkpVSGFqUXJ0dzFxVFNndzAtLVhxUHdSRU0wRFd0VXFsNURIekVoYloySjFUVEloSTdHR2ZldXMyWWc?oc=5",
       "fp": "league|pochettino|rashford|united"
     },
     {
-      "entity": "This Morning's Josie Gibson announces pregnancy news during today's live show",
+      "entity": "African Countries Step Up COVID-19 Surveillance After New Variant Emerges in South Africa",
       "source": "googlenews",
       "phase": "BREAKING",
       "status": "PLATEAU",
       "countries": [
         "GB",
-        "IE"
+        "ZA"
       ],
       "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "Digital Spy",
-        "The Irish Sun"
-      ],
-      "effectiveCountries": 2,
-      "syndicated": false,
-      "ageHours": 0.7,
-      "score": 72.2,
-      "confidence": 0.57,
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2Y0X3pTRWhNb2VMSi03VDRYSjVIcE8xQ09xU0ZZc1I2b0JELXRzSkN4NjZ0TUloRDZBSGZXWnFoMVY0QWEtQ05STW5Xc005UHI1VFpSUEhZR2Z1V0ZRSVFCNV9EeEFWY1N5eThZTDU2eDhCR1d1blZXZ245QXFQbU1R?oc=5",
-      "fp": "gibson|josie|morning's"
-    },
-    {
-      "entity": "The Justin Timberlake documentary shows how broken we are as a society",
-      "source": "googlenews",
-      "phase": "BREAKING",
-      "status": "CLIMBING",
-      "countries": [
-        "US",
-        "GB",
-        "CA"
-      ],
-      "countryCount": 3,
       "newCountries": 0,
       "articleCount": 3,
       "publisherCount": 3,
       "publishers": [
-        "Entertainment Weekly",
-        "The Independent",
-        "CTV News"
+        "Sky Sports",
+        "SuperSport",
+        "Ecofin Agency"
       ],
-      "effectiveCountries": 3,
+      "effectiveCountries": 2,
       "syndicated": false,
-      "ageHours": 3.8,
-      "score": 71,
+      "ageHours": 4.5,
+      "score": 62.2,
       "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOWtCN1VfQmd4MzNNNVkxckRISlVNWnk3VFlNb2o4ZHRucDB4Y3dTTlZESUpoQ2lCM2JGVFJ6TWtxSy1ZTVVGajVWWk9xeFRtT3RVeUktejN1RTRXRVU1TG42TDk5YjNlUHNUQzdWdXNUYndYWUdtaDhNQ0JuZjN6eA?oc=5",
-      "fp": "justin|timberlake"
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMTAzRkJUZGgzQ1Z1RWZ0UFZ6bEhXTXB4dGpIOW1vUEhtTUJEd013ZHVPQUJiQTJnNjYtLUZuNU5HZTItZk83cE45anJBa2c4WGNNeVh3YlFzakpjVktMeXhJMnRsVEVHMVAzb0g4T3V2bW83RXVJN25YbXhBTnJ4MVVjaGtMbTBfZ05jWXprOVZSck1mb3JlQ0EwVU9JS290QkFlVUNEaGhFcE92NmJPUlBKbzNyVzNuUF9XT205QjMyUW12elgzTXZqa203YmZJS2Z4X0pTUGxEc0ZzaUVlODdKRkU0cWdCT2FVRFI0b2Nndw?oc=5",
+      "fp": "baker|ipl|sonny|south"
     },
     {
-      "entity": "Magnitude 7.2 earthquake strikes off northern Japan",
+      "entity": "Alan Kelly announced as Chair of Judging for Irish Audio Awards 2027",
       "source": "googlenews",
       "phase": "BREAKING",
       "status": "PLATEAU",
       "countries": [
-        "US",
-        "IN"
+        "IE",
+        "KE"
       ],
       "countryCount": 2,
       "newCountries": 0,
       "articleCount": 2,
       "publisherCount": 2,
       "publishers": [
-        "Euronews",
-        "The Times of India"
+        "Business Plus",
+        "Variety"
       ],
       "effectiveCountries": 2,
       "syndicated": false,
-      "ageHours": 3.7,
-      "score": 66.6,
+      "ageHours": 1.3,
+      "score": 59.6,
+      "confidence": 0.35,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YMVRaR2hHM1RfdnhNQ2d6MU1GZmx3b29sWFRITmxFSHFMVU9HNjhBNERVZ0R1VmR6U0pGTGt3VDNGUDdGbVhZb2M0dnBYMzZaRWFJUjk1a0U0bTgyR19qMHlFaUZ6NG5xdjd5S0NTUXdqdDhaTFNSZ093?oc=5",
+      "fp": "chair|irish|judging|kelly"
+    },
+    {
+      "entity": "Sara Duterte tells Marcos’ next vice president: ‘Good luck!’",
+      "source": "googlenews",
+      "phase": "BREAKING",
+      "status": "PLATEAU",
+      "countries": [
+        "PH",
+        "MY"
+      ],
+      "countryCount": 2,
+      "newCountries": 0,
+      "articleCount": 2,
+      "publisherCount": 2,
+      "publishers": [
+        "ABS-CBN",
+        "The Star"
+      ],
+      "effectiveCountries": 2,
+      "syndicated": false,
+      "ageHours": 5.7,
+      "score": 58.9,
       "confidence": 0.57,
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWllVSVp4RkNZRzE4cnozU1VNelVEZldlYkJvRkY4bnJVdTBQbUxiam8zd0w0SWFvdEozNThVbmdScnN2UmhBalN3YVFVWkJFR1Y0VG9MTnM0YXRUOWZpdXdiOTQ2MWNvblB5bjdHNXFoTXR1czc5eGNFWEJqY1hMSWpzMFMzYXVJVG1SemJ4WQ?oc=5",
-      "fp": "japan"
-    },
-    {
-      "entity": "Saudi Arabia Raises Saudization Requirement to 50%",
-      "source": "googlenews",
-      "phase": "BREAKING",
-      "status": "PLATEAU",
-      "countries": [
-        "NG",
-        "PK"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "WR Immigration",
-        "Dawn"
-      ],
-      "effectiveCountries": 2,
-      "syndicated": false,
-      "ageHours": 3.2,
-      "score": 61.4,
-      "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcU1YZTlYN0FScHhnUVhxb0JYX0Y5dEVrc0JZY2ZNSk1CNEtfU2lkLWhwMHZMcVZfOUx4b2ZoRUdkUVo0SjRCcU8waXBXSFVwcVg3aWlQTHFvSllCZ0tTTjVZSmQ2ZnJiMTBqMVFJM1dZaVlOWjVJTi1JVVJCMmRYclJJZW1UVGJfQkJFZWM3WGRDX3JoWHlCZWhTYw?oc=5",
-      "fp": "arabia|raises|requirement|saudization"
-    },
-    {
-      "entity": "Wildfire Smoke Exposure Raises Breast Cancer Risk, Especially in Never-Smokers",
-      "source": "googlenews",
-      "phase": "BREAKING",
-      "status": "PLATEAU",
-      "countries": [
-        "NG",
-        "PK"
-      ],
-      "countryCount": 2,
-      "newCountries": 0,
-      "articleCount": 2,
-      "publisherCount": 2,
-      "publishers": [
-        "Cancer Therapy Advisor",
-        "Targeted Onc"
-      ],
-      "effectiveCountries": 2,
-      "syndicated": false,
-      "ageHours": 5.4,
-      "score": 57.8,
-      "confidence": 0.35,
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNmE2SEtadWtYNTlhNmkxOVltalJYMEhmOE1LOEluOWhWN0t6dTFpbjNMMGhaakg5dExsVVRnZ2JjRVdTZzR1NkFpOUZKYTB0X3diX0JIZ2xEb1VPMkswYzFPMkI3X0dYREJZaTFSelFQNGl5S2ZuaE0zX3VKbXo1dnVPNTlZdWdqQlVZeHB4LWV6S2tLcmxlS2wyaXlwTU9YeTY0QXhGZXp1OGtW?oc=5",
-      "fp": "breast|exposure|raises|smoke"
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSnBZUzQwT0pIU1VBekFTZUs4SE1iLWJZS19VVXFvWjM3ZWhEd05BbE1laVZmbmlzb21RdWQzeU9nbWZZRVA4cFNLQkJ2SDMxY3R0ZUw5ZndUVDV4dEFxcWVBeW5GSmRpTi1mZjFyMjc0YWIzNUtQVFhlOVNNOElBUWpHTTJ6Y09Tb1R3YWZsRWpVV08xNVAxX2g3T0F2VVR0Nzc0bkJselpiRjg?oc=5",
+      "fp": "duterte|good|marcos|sara"
     }
   ],
   "global": [
     {
-      "entity": "British PM Andy Burnham vows to work with King Charles to replace historic House of Lords",
+      "entity": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
       "source": "googlenews",
       "phase": "GLOBAL",
       "status": "IGNITION",
@@ -287,31 +286,31 @@
         "CA",
         "IE",
         "NZ",
-        "PK"
+        "AU"
       ],
       "countryCount": 7,
       "newCountries": 0,
       "articleCount": 7,
       "publisherCount": 7,
       "publishers": [
-        "NBC News",
-        "The Guardian",
-        "The Hindu",
-        "The Globe and Mail",
+        "NPR",
+        "BBC",
+        "The Times of India",
+        "CTV News",
         "The Irish Times",
-        "1News",
-        "BBC"
+        "RNZ",
+        "News.com.au"
       ],
       "effectiveCountries": 7,
       "syndicated": false,
-      "ageHours": 0.6,
+      "ageHours": 0.3,
       "score": 100,
       "confidence": 0.79,
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFBfT0hEMm1WZ3dOWTlsbktlOTZHZGt6LUVHZ0NLZXBnUXo0aXhxdzRSZTRLTWpDcHM0REg3OEg1VThPd2ZQWkNBNklEQzJxYnRBYXQzUmpJVEJDU09CTnBjNVUtZmtfdlNnSjJqVjBuSEppUUc2NzlhUUpyb3dUZlBzdjRZa3UzVlJLYU56UzdzTk1oRTU1bk1PWFhmNzlwd3B4U3BsRTBObGdSSy1SQUZoV19MSWZGSHA5aldHSVZ0dF9i?oc=5",
-      "fp": "andy|burnham|charles|king"
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEVmelF5S3dncUZ3cDFoUFlIOXZFb2xqd1FmdU1NbHJRYVBLUl8tT0M0UTFtcl9IdnFJUW1LaVloVlgwRHNzaFJzd1J6Yndha3FTbVBPaHh4TEZDTzBmT2c2dTN2bmY5Y1R0dVVUZXE0RDUxTnNIcDd3Z2xONGw0cDFxdjRuTWdIQ3pkdWRseUlxTmQtWWJ0WjZvQQ?oc=5",
+      "fp": "ceo|luigi|mangione|thompson's"
     }
   ],
   "signals": [
@@ -326,32 +325,14 @@
       "syndicated": false,
       "ageHours": 24,
       "score": 100,
-      "confidence": 0.79,
+      "confidence": 0.57,
       "category": null,
       "why": null,
       "angle": null,
       "url": "https://en.wikipedia.org/wiki/Howard_Lutnick"
     },
     {
-      "entity": "Trump's Epstein files veto vote",
-      "source": "bluesky",
-      "phase": "SIGNAL",
-      "status": "CLIMBING",
-      "countries": [],
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 89.2,
-      "confidence": 0.79,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/01222edc9c98"
-    },
-    {
-      "entity": "how long is avengers doomsday",
+      "entity": "is there an end credit scene in doomsday",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -365,7 +346,25 @@
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://trends.google.com/trends/explore?q=how%20long%20is%20avengers%20doomsday&geo=GB"
+      "url": "https://trends.google.com/trends/explore?q=is%20there%20an%20end%20credit%20scene%20in%20doomsday&geo=GB"
+    },
+    {
+      "entity": "Hegseth's \"four Bs\" speech",
+      "source": "bluesky",
+      "phase": "SIGNAL",
+      "status": "CLIMBING",
+      "countries": [],
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 71.4,
+      "confidence": 0.35,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5d4e64a649b5"
     },
     {
       "entity": "Sara Duterte",
@@ -385,7 +384,7 @@
       "url": "https://en.wikipedia.org/wiki/Sara_Duterte"
     },
     {
-      "entity": "best christmas movies of all time",
+      "entity": "doomsday box office",
       "source": "gtrends",
       "phase": "SIGNAL",
       "status": "PLATEAU",
@@ -394,15 +393,67 @@
       "effectiveCountries": 1,
       "syndicated": false,
       "ageHours": 12,
-      "score": 80.6,
-      "confidence": 0.79,
+      "score": 88.4,
+      "confidence": 1,
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://trends.google.com/trends/explore?q=best%20christmas%20movies%20of%20all%20time&geo=GB"
+      "url": "https://trends.google.com/trends/explore?q=doomsday%20box%20office&geo=IN"
     },
     {
-      "entity": "Congress Chinese car ban bill",
+      "entity": "Luigi Mangione court hearing",
+      "source": "bluesky",
+      "phase": "SIGNAL",
+      "status": "PLATEAU",
+      "countries": [],
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 71,
+      "confidence": 0.57,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/de022e90c13e"
+    },
+    {
+      "entity": "Tommy Tuberville",
+      "source": "wikipedia",
+      "phase": "CONFIRMED",
+      "status": "IGNITION",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 24,
+      "score": 100,
+      "confidence": 0.57,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://en.wikipedia.org/wiki/Tommy_Tuberville"
+    },
+    {
+      "entity": "avengers doomsday post credit scene",
+      "source": "gtrends",
+      "phase": "SIGNAL",
+      "status": "PLATEAU",
+      "countryCount": 1,
+      "newCountries": 0,
+      "effectiveCountries": 1,
+      "syndicated": false,
+      "ageHours": 12,
+      "score": 88.4,
+      "confidence": 1,
+      "category": null,
+      "why": null,
+      "angle": null,
+      "url": "https://trends.google.com/trends/explore?q=avengers%20doomsday%20post%20credit%20scene&geo=DE"
+    },
+    {
+      "entity": "Schumer outlines Senate Democratic agenda",
       "source": "bluesky",
       "phase": "SIGNAL",
       "status": "CLIMBING",
@@ -412,12 +463,12 @@
       "effectiveCountries": 1,
       "syndicated": false,
       "ageHours": 12,
-      "score": 79.1,
-      "confidence": 0.57,
+      "score": 69.8,
+      "confidence": 0.35,
       "category": null,
       "why": null,
       "angle": null,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/90799d4a9463"
+      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/fc29a3d1d3ed"
     },
     {
       "entity": "House of Lords",
@@ -430,63 +481,11 @@
       "syndicated": false,
       "ageHours": 24,
       "score": 100,
-      "confidence": 0.79,
+      "confidence": 0.57,
       "category": null,
       "why": null,
       "angle": null,
       "url": "https://en.wikipedia.org/wiki/House_of_Lords"
-    },
-    {
-      "entity": "Luigi Mangione federal court case",
-      "source": "bluesky",
-      "phase": "SIGNAL",
-      "status": "PLATEAU",
-      "countries": [],
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 75.4,
-      "confidence": 0.57,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/de022e90c13e"
-    },
-    {
-      "entity": "fort bend crawford football",
-      "source": "gtrends",
-      "phase": "SIGNAL",
-      "status": "PLATEAU",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 12,
-      "score": 72.8,
-      "confidence": 0.57,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://trends.google.com/trends/explore?q=fort%20bend%20crawford%20football&geo=US"
-    },
-    {
-      "entity": "Impeachment trial of Sara Duterte",
-      "source": "wikipedia",
-      "phase": "CONFIRMED",
-      "status": "IGNITION",
-      "countryCount": 1,
-      "newCountries": 0,
-      "effectiveCountries": 1,
-      "syndicated": false,
-      "ageHours": 24,
-      "score": 100,
-      "confidence": 0.57,
-      "category": null,
-      "why": null,
-      "angle": null,
-      "url": "https://en.wikipedia.org/wiki/Impeachment_trial_of_Sara_Duterte"
     }
   ]
 }
